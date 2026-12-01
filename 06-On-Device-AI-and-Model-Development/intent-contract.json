@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vasooli Bhai proposal-only inference contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["intent", "amount_text", "date_text", "needs_clarification"],
+  "properties": {
+    "intent": {"enum": ["pay_full", "propose_split", "propose_date", "claim_paid", "dispute", "opt_out", "wrong_number", "human_help", "summary", "lookup", "pause_request", "clarify"]},
+    "amount_text": {"type": ["string", "null"], "maxLength": 80},
+    "date_text": {"type": ["string", "null"], "maxLength": 120},
+    "needs_clarification": {"type": "boolean"}
+  }
+}

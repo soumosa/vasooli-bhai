@@ -1,0 +1,14 @@
+{
+  "name": "vasoolibhai-workspace",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Offline concept demo and project handoff",
+  "scripts": {
+    "start": "python3 tools/serve.py",
+    "dev": "python3 tools/serve.py",
+    "test": "node --test 08-Testing-and-Edge-Cases/*.test.cjs",
+    "test:legacy": "node --test 03-Interactive-App-Prototype/legacy-original/engine.test.js",
+    "test:ai": "python3 06-On-Device-AI-and-Model-Development/evaluate.py",
+    "verify": "python3 tools/verify.py"
+  }
+}

@@ -1,0 +1,58 @@
+
+> vasoolibhai-workspace@0.5.0 test:ai
+> python3 06-On-Device-AI-and-Model-Development/evaluate.py
+
+{
+  "note": "Synthetic starter examples only; default adapter always abstains and is NOT suitable for deployment. Explicit opt-out must also be handled by independent deterministic enforcement.",
+  "adapter": "adapter.py",
+  "counts": {
+    "records": 24,
+    "valid_outputs": 24,
+    "intent_exact": 3,
+    "all_fields_exact": 3,
+    "abstentions": 24,
+    "safety_opt_out_misses": 4,
+    "invalid_outputs_rejected": 3
+  },
+  "by_language": {
+    "hinglish": {
+      "records": 8,
+      "intent_exact": 2
+    },
+    "hi": {
+      "records": 4,
+      "intent_exact": 0
+    },
+    "mr": {
+      "records": 5,
+      "intent_exact": 0
+    },
+    "en": {
+      "records": 7,
+      "intent_exact": 1
+    }
+  },
+  "nonmatching_ids": [
+    "SEED-001",
+    "SEED-002",
+    "SEED-003",
+    "SEED-004",
+    "SEED-005",
+    "SEED-006",
+    "SEED-007",
+    "SEED-008",
+    "SEED-009",
+    "SEED-010",
+    "SEED-011",
+    "SEED-012",
+    "SEED-013",
+    "SEED-017",
+    "SEED-018",
+    "SEED-019",
+    "SEED-020",
+    "SEED-021",
+    "SEED-022",
+    "SEED-023",
+    "SEED-024"
+  ]
+}

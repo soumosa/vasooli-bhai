@@ -1,0 +1,39 @@
+AOSP AUDIO ATTRIBUTION — Vasooli Bhai concept videos
+
+Copyright (C) The Android Open Source Project.
+Licensed under the Apache License, Version 2.0.
+See LICENSE-AOSP-APACHE-2.0.txt for the full license.
+
+Selected notification: aosp_default_pixiedust.wav (Pixie Dust)
+Selected touch effect: aosp_touch_tick.wav (Effect_Tick_48k)
+
+Pixie Dust is the default notification sound specified by AOSP's current
+aosp_product.mk. Android manufacturers, app channels, and user settings can
+override this. It is not asserted to be Paytm's universal custom sound.
+
+Default configuration:
+https://android.googlesource.com/platform/build/+/refs/heads/main/target/product/aosp_product.mk
+Property: ro.config.notification_sound?=pixiedust.ogg
+
+Original notification asset:
+https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/data/sounds/notifications/pixiedust.ogg
+Original touch asset:
+https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/data/sounds/effects/ogg/Effect_Tick_48k.ogg
+
+Package license declaration:
+https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/data/sounds/Android.bp
+License definition:
+https://android.googlesource.com/platform/build/soong/+/refs/heads/main/licenses/Android.bp
+License text:
+https://android.googlesource.com/platform/build/soong/+/refs/heads/main/licenses/LICENSE
+
+Modifications: Original Ogg assets are retained unmodified. WAV derivatives
+were decoded to 48 kHz stereo signed 16-bit PCM. Pixie Dust was converted
+from mono using ffmpeg's default channel mapping; no content was trimmed.
+Any volume changes and placement in the videos are video-mixing changes.
+
+Adara is retained as an unused stock alternative from:
+https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/data/sounds/notifications/ogg/Adara.ogg
+
+For original/derivative SHA-256 values and audio measurements, see
+audio_manifest.json.

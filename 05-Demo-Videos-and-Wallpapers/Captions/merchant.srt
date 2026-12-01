@@ -1,0 +1,187 @@
+1
+00:00:00,000 --> 00:00:06,750
+Android home screen → notification → Paytm
+
+2
+00:00:06,800 --> 00:00:10,050
+Sourabh opens Paytm for Business. Existing services are visible and disabled for this concept.
+
+3
+00:00:10,100 --> 00:00:13,450
+Open Vasooli Bhai from the merchant’s existing Paytm home.
+
+4
+00:00:13,500 --> 00:00:16,750
+Three customer tabs total ₹2,700. Enable the assistant.
+
+5
+00:00:16,800 --> 00:00:22,750
+Choose review before sending, Hindi/Hinglish and permitted Paytm or SMS reminders.
+
+6
+00:00:22,800 --> 00:00:26,050
+The agent is enabled; Sourabh remains in control of every reminder.
+
+7
+00:00:26,100 --> 00:00:30,050
+Y N owes ₹850, Vinayak K ₹1,250 and Jaipal ₹600. Vinayak needs SMS permission.
+
+8
+00:00:30,100 --> 00:00:32,750
+The missing permission holds Vinayak’s reminder.
+
+9
+00:00:32,800 --> 00:00:35,250
+Open contact preferences.
+
+10
+00:00:35,300 --> 00:00:37,050
+Permission is recorded per channel.
+
+11
+00:00:37,100 --> 00:00:41,450
+Record Vinayak’s explicit SMS choice with the in-shop permission note.
+
+12
+00:00:41,500 --> 00:00:44,450
+Prepare eligible reminders.
+
+13
+00:00:44,500 --> 00:00:49,950
+Review the exact Paytm message for Y N before sending.
+
+14
+00:00:50,000 --> 00:00:54,450
+Approve the discreet SMS update for Vinayak K.
+
+15
+00:00:54,500 --> 00:00:58,650
+Approve Jaipal’s SMS. The customer page carries balances and replies.
+
+16
+00:00:58,700 --> 00:01:05,450
+After the customers respond, Sourabh returns to the review queue.
+
+17
+00:01:05,500 --> 00:01:09,650
+Two proposals need approval; Jaipal’s payment claim needs verification.
+
+18
+00:01:09,700 --> 00:01:13,850
+Review Y N’s proposed ₹450 now and ₹400 on 4 December.
+
+19
+00:01:13,900 --> 00:01:17,650
+Approve the split. A proposal alone is not a payment.
+
+20
+00:01:17,700 --> 00:01:20,850
+The approved request and future date are attached to Y N’s tab.
+
+21
+00:01:20,900 --> 00:01:23,250
+Open Vinayak K’s salary-date proposal.
+
+22
+00:01:23,300 --> 00:01:27,050
+Review ₹1,250 proposed for 7 December.
+
+23
+00:01:27,100 --> 00:01:30,850
+Approve the date; the ₹1,250 balance remains due.
+
+24
+00:01:30,900 --> 00:01:33,950
+The promise is now recorded.
+
+25
+00:01:34,000 --> 00:01:36,350
+Open Jaipal’s payment verification case.
+
+26
+00:01:36,400 --> 00:01:40,350
+A cash-payment claim leaves ₹600 outstanding until Sourabh verifies it.
+
+27
+00:01:40,400 --> 00:01:43,350
+Record cash only after checking the counter register.
+
+28
+00:01:43,400 --> 00:01:45,150
+A cash receipt is separate from digital confirmation.
+
+29
+00:01:45,200 --> 00:01:47,350
+Type the verification note from the counter register.
+
+30
+00:01:47,400 --> 00:01:52,350
+Confirm the verified ₹600 cash receipt.
+
+31
+00:01:52,400 --> 00:01:55,750
+Jaipal’s verified cash settles the account.
+
+32
+00:01:55,800 --> 00:02:02,550
+4 December, 6 PM: Y N’s remaining payment is due.
+
+33
+00:02:02,600 --> 00:02:06,550
+₹1,050 is collected so far: ₹600 cash and Y N’s successful ₹450 retry. ₹1,650 remains due.
+
+34
+00:02:06,600 --> 00:02:09,350
+Prepare the one due follow-up. Vinayak’s 7 December promise is still upcoming.
+
+35
+00:02:09,400 --> 00:02:13,950
+Approve the follow-up for Y N’s remaining ₹400.
+
+36
+00:02:14,000 --> 00:02:19,350
+After Y N’s confirmed payment, total received is ₹1,450 and outstanding is ₹1,250.
+
+37
+00:02:19,400 --> 00:02:21,850
+Open the financial breakdown.
+
+38
+00:02:21,900 --> 00:02:28,850
+₹2,700 purchases − ₹850 digital − ₹600 cash − ₹0 credits = ₹1,250 outstanding.
+
+39
+00:02:28,900 --> 00:02:30,650
+Close the breakdown and open the customer list.
+
+40
+00:02:30,700 --> 00:02:35,650
+Y N and Jaipal are settled. Vinayak K’s ₹1,250 promise remains open.
+
+41
+00:02:35,700 --> 00:02:40,450
+The activity log names the customer, actor, action and time.
+
+42
+00:02:40,500 --> 00:02:43,650
+Review the permitted follow-up and its approval trail.
+
+43
+00:02:43,700 --> 00:02:48,350
+The failed attempt and successful retry remain visible in the log.
+
+44
+00:02:48,400 --> 00:02:52,850
+Cash verification and both approvals remain tied to the correct people.
+
+45
+00:02:52,900 --> 00:02:55,350
+Bhai keeps the merchant’s replies, decisions and confirmed payments together.
+
+46
+00:02:55,400 --> 00:02:57,850
+Ask Bhai for the collection summary.
+
+47
+00:02:57,900 --> 00:03:04,850
+₹1,250 remains in one open tab. ₹1,450 is collected: ₹850 digital plus ₹600 cash.

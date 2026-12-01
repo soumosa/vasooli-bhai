@@ -1,0 +1,72 @@
+Vasooli Bhai v3 — independent source-frame audit
+Reviewed: 30 November 2026
+Scope: 84 captured JPEGs in /workspace/shared/vasooli-persona-frames
+  Merchant m01–m45; Y N y01–y23; Vinayak K v01–v08; Jaipal j01–j08.
+Also inspected all four Android notification shell PNGs.
+Method: visual inspection of each source image. This is not final encoded-video QA.
+
+RESULT
+No blocker found: no incorrect financial amount, stale customer/shop identity,
+or clipped essential message or action in the inspected frames.
+
+CONTINUITY CHECKS
+- Exact shop name: Sourabh ke Swadisht Soumose.
+- Customer names: Y N, Vinayak K and Jaipal; merchant Sourabh.
+- Initial ledger: 850 + 1,250 + 600 = 2,700.
+- Y N: pending/processing/failed first attempt leaves 850 due. Successful 450
+  retry leaves 400. 4 Dec, 6 PM payment settles the account. y23 contains two
+  separate confirmed receipts: 450 on 30 Nov and 400 on 4 Dec.
+- Vinayak: 1,250 remains due after approval of 7 Dec, 6 PM promise. No receipt
+  or settlement is shown for him.
+- Jaipal: claim leaves 600 due pending verification. Merchant records verified
+  cash; customer sees a 600 cash receipt and zero outstanding.
+- Final m37/m38: purchases 2,700; confirmed digital 850; recorded cash 600;
+  credits zero; outstanding 1,250. Two settled accounts, one future promise.
+- SMS draft/body is generic; public notification previews expose no customer
+  names or balances. Personalised Paytm content appears inside the account.
+- Customer form dates and dialogue are readable; submitted Hinglish is intact.
+
+MINOR PRESENTATION POINTS
+1. m16/m18 and m21/m23 use ISO dates while other screens use readable dates.
+   Dates are unambiguous and financially correct; no recapture is required for
+   continuity. Parent has acknowledged this as a minor presentation choice.
+2. m39 activity says “400 received. 0 remains outstanding” without an adjacent
+   customer name, below the global 1,250 balance. A short “Y N settled” caption
+   would make the event scope immediately clear.
+3. Guide Jaipal step “See reminders pause while Sourabh checks the receipt” is
+   stronger than the visible verification status. Suggested exact replacement:
+   “See the payment marked for verification while 600 remains due.” Pause
+   behavior is engine-tested; the screenshots visibly establish verification.
+4. Source captures still have the prototype 9:41 status bar. Android composition
+   is expected to replace this with 17:30 / 18:00; verify in final exports.
+
+GUIDE FILMED CLAIMS
+Visually supported: setup/review-first; missing SMS permission and recorded
+permission; three reminder approvals; split/date proposals and merchant
+approvals; failed payment/retry/confirmation; cash claim and verified receipt;
+future unpaid promise; due follow-up; final finance breakdown and activity log.
+Opt-out, wrong person, disputes and other non-filmed branches remain labelled
+engine-tested or design-only, as appropriate. No exhaustive-coverage claim.
+
+SUGGESTED FINAL LIMITATION SENTENCE
+These fictional phone-screen videos demonstrate scripted workflows;
+notifications, SMS, payments and AI responses are simulated, with no live
+Paytm integration or on-device model yet.
+
+FOLLOW-UP
+Authorized guide correction applied: Jaipal step now reads, “See the payment
+marked for verification while ₹600 remains due.” The three-page print layout
+is retained. Parent is updating visible activity entries with customer names
+and removing presenter clock controls from the displayed business log; those
+replacement frames are pending independent inspection.
+
+FINAL REPLACEMENT REVIEW
+Replacement m39–m42 and m45 were visually reviewed. Customer names now label
+customer events; the event-level zero balance is clearly Y N’s. The business
+log shows 35 events and no presenter clock rows in the inspected sequence.
+The summary reads “1 open tab” and exactly reconciles 1,250 outstanding with
+1,450 confirmed collected (850 digital + 600 cash), zero credits. m43/m44 were
+also inspected. No new clipping, identity or amount issue was found. The guide
+revision and activity-ambiguity findings are resolved. Only the minor ISO-date
+format variation remains. Final encoded audio/video and Android status-bar
+composition remain the parent renderer’s QA scope.

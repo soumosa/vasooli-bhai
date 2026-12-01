@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:06,750
+Android home screen → notification → Paytm
+
+2
+00:00:06,800 --> 00:00:11,750
+Y N opens the private Paytm conversation and reviews ₹850 due.
+
+3
+00:00:11,800 --> 00:00:14,750
+Choose a split payment that fits irregular income.
+
+4
+00:00:14,800 --> 00:00:16,950
+The split form keeps amounts and the proposed date explicit.
+
+5
+00:00:17,000 --> 00:00:23,950
+Propose ₹450 now and ₹400 on 4 December at 6 PM, with the complete Hinglish explanation.
+
+6
+00:00:24,000 --> 00:00:27,450
+The proposal is waiting for approval. ₹850 remains outstanding.
+
+7
+00:00:27,500 --> 00:00:31,450
+The original reply is recorded; only Sourabh can approve the new plan.
+
+8
+00:00:31,500 --> 00:00:34,950
+After Sourabh approves, the agreed plan appears. The balance has not yet changed.
+
+9
+00:00:35,000 --> 00:00:39,950
+The approved plan requests ₹450 now and keeps ₹400 due on 4 December.
+
+10
+00:00:40,000 --> 00:00:43,950
+Review the shop, ₹450 amount and ₹400 balance after confirmation.
+
+11
+00:00:44,000 --> 00:00:46,950
+A payment attempt is processing. ₹850 remains due until confirmation.
+
+12
+00:00:47,000 --> 00:00:50,450
+Wait for the payment result; starting an attempt does not credit the ledger.
+
+13
+00:00:50,500 --> 00:00:53,450
+The first attempt failed. The balance stays ₹850.
+
+14
+00:00:53,500 --> 00:00:58,950
+Payment was not confirmed. Retry with a fresh attempt.
+
+15
+00:00:59,000 --> 00:01:02,450
+Confirm the new ₹450 attempt.
+
+16
+00:01:02,500 --> 00:01:04,950
+The new attempt waits for confirmation.
+
+17
+00:01:05,000 --> 00:01:09,950
+The successful retry credits ₹450 and leaves ₹400 outstanding.
+
+18
+00:01:10,000 --> 00:01:14,450
+A confirmed ₹450 digital receipt is recorded.
+
+19
+00:01:14,500 --> 00:01:21,250
+4 December, 6 PM: the scheduled follow-up arrives on Y N’s Android home screen.
+
+20
+00:01:21,300 --> 00:01:25,250
+The private account still shows the remaining ₹400.
+
+21
+00:01:25,300 --> 00:01:29,250
+The agreed date has arrived. Pay the remaining ₹400.
+
+22
+00:01:29,300 --> 00:01:33,250
+Confirm ₹400 to complete the account.
+
+23
+00:01:33,300 --> 00:01:35,750
+The last payment waits for a successful result.
+
+24
+00:01:35,800 --> 00:01:40,750
+The confirmed payment settles Y N’s balance to ₹0.
+
+25
+00:01:40,800 --> 00:01:46,750
+Two confirmed receipts—₹450 and ₹400—explain the settled ₹850 account.

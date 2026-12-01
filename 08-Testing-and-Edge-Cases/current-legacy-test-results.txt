@@ -1,0 +1,50 @@
+
+> vasoolibhai-workspace@0.5.0 test:legacy
+> node --test 03-Interactive-App-Prototype/legacy-original/engine.test.js
+
+TAP version 13
+# Subtest: full pitch flow, no double credit, settles and stops
+ok 1 - full pitch flow, no double credit, settles and stops
+  ---
+  duration_ms: 22.132756
+  type: 'test'
+  ...
+# Subtest: rejects invalid totals, below-policy amounts, and invalid dates
+ok 2 - rejects invalid totals, below-policy amounts, and invalid dates
+  ---
+  duration_ms: 0.406722
+  type: 'test'
+  ...
+# Subtest: 9 AM inclusive and 8 PM exclusive; outside hours issue nothing
+ok 3 - 9 AM inclusive and 8 PM exclusive; outside hours issue nothing
+  ---
+  duration_ms: 0.187192
+  type: 'test'
+  ...
+# Subtest: consent, disputes and opt-out prevent new sends
+ok 4 - consent, disputes and opt-out prevent new sends
+  ---
+  duration_ms: 3.695617
+  type: 'test'
+  ...
+# Subtest: day 7 request can be replaced by a split after the day 12 offer
+ok 5 - day 7 request can be replaced by a split after the day 12 offer
+  ---
+  duration_ms: 0.706583
+  type: 'test'
+  ...
+# Subtest: day 18 and missed promise only log merchant review
+ok 6 - day 18 and missed promise only log merchant review
+  ---
+  duration_ms: 0.655215
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 87.755346

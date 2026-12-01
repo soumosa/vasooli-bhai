@@ -1,0 +1,1341 @@
+{
+  "workspace": "VasooliBhai",
+  "version": "0.5.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 110,
+      "sha256": "93dae4ac52f3abc2642f9047cdbe9b79065a2b46003af598e45d2731693b2e5c"
+    },
+    {
+      "path": "01-Product-Vision-and-Requirements/Current-PRD.md",
+      "bytes": 4548,
+      "sha256": "6acbf8c63d609dc418aac8e564bbf2a9493095df57e9a8ab8333da5f2df04e9c"
+    },
+    {
+      "path": "01-Product-Vision-and-Requirements/Original-PRD.docx",
+      "bytes": 44465,
+      "sha256": "ee0e6242a3fc46f0a48a3d2b77bb429bb2c0b5e6f79264f03fa687afb902c549"
+    },
+    {
+      "path": "02-Paytm-Branding-and-Design-System/Brand-Asset-Provenance-Original.md",
+      "bytes": 1842,
+      "sha256": "321abd9605cb4a97f04957862941b3bd14cfea86b82f710ab653bcff71144398"
+    },
+    {
+      "path": "02-Paytm-Branding-and-Design-System/Design-System.md",
+      "bytes": 2348,
+      "sha256": "dffedac2e061f371eaac06fbcc4e0a6dabcdc771bf22ba6a10b1f4fbd97ee497"
+    },
+    {
+      "path": "02-Paytm-Branding-and-Design-System/Inter-OFL.txt",
+      "bytes": 4376,
+      "sha256": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39"
+    },
+    {
+      "path": "02-Paytm-Branding-and-Design-System/paytm-business.svg",
+      "bytes": 18393,
+      "sha256": "e52f04c95262af353bf50eede6200d56fd4f66d85ad46c693e9c01c788b21c65"
+    },
+    {
+      "path": "02-Paytm-Branding-and-Design-System/tokens.json",
+      "bytes": 445,
+      "sha256": "c90f49df6b5f4c29e7389d993682a1d5e9a8fcb84896aaf861e082eb654f97ad"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/Original-Source.zip",
+      "bytes": 20049,
+      "sha256": "4748e0d9458793310ccda075eba846cc3514a904b06dfacaa5933ef62b240702"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/README.md",
+      "bytes": 2388,
+      "sha256": "9826571d1ecfdc672a129fe32cc59efdd7cd0d109f6bd535e0ac4f8853b3bc3b"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/CHANGELOG.md",
+      "bytes": 1303,
+      "sha256": "75aa3c336463a223ba33f645d722614c5a820752e205fdea9f22ffc092849a6f"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/README.md",
+      "bytes": 1830,
+      "sha256": "863c06353277f2ce4e452359179233ac549b52d905806ab45e6baa02d2694837"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/build.py",
+      "bytes": 385,
+      "sha256": "6eb6e5a026eac6a2920f5ed01a737fd42e20c2804c7450a793f844934b56cfd9"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/dist/index.html",
+      "bytes": 19974,
+      "sha256": "6a3e19bb8d67a697ec6655968e19a8062630b9ca48bfe76174c203bdd7ce9e39"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/engine.js",
+      "bytes": 7832,
+      "sha256": "b8692d36662c3cc95bb2c213f9aee3642b69776c233172ce0ff2ca06ba1987f7"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/engine.test.js",
+      "bytes": 3524,
+      "sha256": "112214ba1e99e998dce62bc7be38eaeeaf1b278fb5747c9ceb8dd424045abdaf"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/index.html",
+      "bytes": 5316,
+      "sha256": "46b127d0b6bcf593335422d3e965fbae1b92e0598d38f05127d68c2f36cc3df2"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/legacy-original/ui.js",
+      "bytes": 6850,
+      "sha256": "61250afa167ad13696c65364fb73d9c885f172fb6c5b392baaf6a08a096256a9"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dev.py",
+      "bytes": 1035,
+      "sha256": "d83489dd5c72eabf3e3ff622fc44b10895a30644e7517a9f95869f1fa1459a2a"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/assets/Inter-OFL.txt",
+      "bytes": 4376,
+      "sha256": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/assets/README.md",
+      "bytes": 1842,
+      "sha256": "321abd9605cb4a97f04957862941b3bd14cfea86b82f710ab653bcff71144398"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/assets/paytm-business.svg",
+      "bytes": 18393,
+      "sha256": "e52f04c95262af353bf50eede6200d56fd4f66d85ad46c693e9c01c788b21c65"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/capture.html",
+      "bytes": 24727,
+      "sha256": "5f83d505ecbc9cb4e5a987ce73e04188bf486b4de7277a7fc859545f8b75ea29"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/index.html",
+      "bytes": 22719,
+      "sha256": "67b6d557482460fa49b97ba5203d023ac6a8f3f9ee9c22bb0cbe527544172a99"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/mobile-engine.js",
+      "bytes": 52191,
+      "sha256": "394a9118a7a5a17b622552054e2b518d5a31b11cefb2136ef5f19e590838f8ed"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/mobile-ui.js",
+      "bytes": 57725,
+      "sha256": "9e7c146a2dbfcf2da788baa575f9b86fff7bab1eb57d9b25c9d7cd23122b6895"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/mobile.css",
+      "bytes": 35297,
+      "sha256": "09bfab8927394c7263795feb11a40db6a72b76bb03ee106bd1abf59ea78988fa"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/dist/walkthrough.html",
+      "bytes": 715562,
+      "sha256": "46a0deb34058c4c1b71dd882e929684517cb8a664ba6734b800a898af94e34ee"
+    },
+    {
+      "path": "03-Interactive-App-Prototype/studio/package.json",
+      "bytes": 36,
+      "sha256": "9bfc30b06af54b01f0712c242b5ed393e18d3feeb7693384e914e16840b7722a"
+    },
+    {
+      "path": "04-Merchant-and-Customer-Journeys/Journeys.md",
+      "bytes": 3206,
+      "sha256": "1bf2e0e53e90a9f0b77ec045b04eeba42484bd12f2a911893bae4ae1737d2179"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/AUDIO_ATTRIBUTION.txt",
+      "bytes": 1918,
+      "sha256": "a578dc3637240d29b881e1bc2983cc63288a0e35f19b667b1707686a7341a31f"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Captions/jaipal.srt",
+      "bytes": 1050,
+      "sha256": "0db591697ca101bd5932fee877002e08e3b41307c2a7e389c0728a516779dad4"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Captions/merchant.srt",
+      "bytes": 4407,
+      "sha256": "a8fb02d811da9ad66c3de2282e8752601a52b6bd69597e2d626788270a05e22b"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Captions/vinayak.srt",
+      "bytes": 1014,
+      "sha256": "6e7b44dfad0e46635a106463b762fe3cd0d6ace9964ae5c1b9e17535646024fa"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Captions/yn.srt",
+      "bytes": 2378,
+      "sha256": "b3819e362854cd490af1f5c3979e10e602b5d49ab3bee95928567a723bd6c82d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/LICENSE-AOSP-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Phone-Lineup.jpg",
+      "bytes": 381109,
+      "sha256": "a8ba98857c7f25411f877e4d20eada26ea8f15605d92c3b3c0de19445cdc86b9"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/README.txt",
+      "bytes": 3403,
+      "sha256": "5a9d2e2690dd3b6de5e6f9dc95f97ddb3b0984336470552160783322e37517d8"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/RENDER-SETUP.md",
+      "bytes": 2041,
+      "sha256": "18a231982e22d7f5eef4624cba45975f5fd12ef971a3849db2d08a1adda935bd"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Vasooli-Bhai-Jaipal.mp4",
+      "bytes": 3286925,
+      "sha256": "835aa4b67188f5f50099ca57b942853bd1c71c512367e1f94a3048e8baea54bc"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Vasooli-Bhai-Merchant.mp4",
+      "bytes": 13755014,
+      "sha256": "ace7b03c2189ccf431bd390e3d1c37da5960d634e2b4bbee42aedb1d4312d397"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Vasooli-Bhai-Vinayak-K.mp4",
+      "bytes": 3367265,
+      "sha256": "a6c221878b040d4a98c65e2ac556a7af456d2aa01325f67f8c6e76aa17a9d837"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Vasooli-Bhai-YN.mp4",
+      "bytes": 7681438,
+      "sha256": "91529e2d2a487f4898c94fafeca0cea049edecb4f2b9e7c7b4438e9e7fa86076"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Walkthrough-Guide.html",
+      "bytes": 715562,
+      "sha256": "46a0deb34058c4c1b71dd882e929684517cb8a664ba6734b800a898af94e34ee"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Wallpapers/jaipal.png",
+      "bytes": 2402924,
+      "sha256": "f699ec374bc37988e64d0cca02a7ddbef1174d061ce46c1d27f95bc85a319d74"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Wallpapers/merchant.png",
+      "bytes": 2155025,
+      "sha256": "5569f6c34beb4a55be547aff24290facfc469845e2c91425b236470fc4e128be"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Wallpapers/vinayak.png",
+      "bytes": 2298982,
+      "sha256": "969e8bf0ebc84de5b5595a56acb3368ec4613624678304d3728f6de205578d01"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/Wallpapers/yn.png",
+      "bytes": 2733830,
+      "sha256": "677fa657d0c5505a0082e06eb81d66086cb3019b9205e2e9116e5e25b77b5f0f"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v2/AUDIO_ATTRIBUTION.txt",
+      "bytes": 1918,
+      "sha256": "a578dc3637240d29b881e1bc2983cc63288a0e35f19b667b1707686a7341a31f"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v2/LICENSE-AOSP-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v2/audio/aosp_default_pixiedust.wav",
+      "bytes": 331998,
+      "sha256": "9a97728dc6aab160161aeb9567536e531fcca3ef6eb70d57ad50069bca59c690"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v2/audio/aosp_touch_tick.wav",
+      "bytes": 17614,
+      "sha256": "97d0c99dac4fa1b607fe439b5db4d5e12d446b2e10726134ea3fc37ee87adc33"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/android_shell.py",
+      "bytes": 39154,
+      "sha256": "f7cf3aa0e3387ea5c745a809e8982ff01812f11b6fa9347d89b98f05b06be4ef"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/keyboard_overlay.py",
+      "bytes": 13291,
+      "sha256": "d320e41b141c62d579d7149dff5e3b4bf980b7063fb54a0ed2e281c282e87dea"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/manifests/jaipal.json",
+      "bytes": 2785,
+      "sha256": "ccdf0163d9f4aa063bd85beee151ba84a74c1e623de03b02a7ee4609489abc5c"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/manifests/merchant.json",
+      "bytes": 10178,
+      "sha256": "414145630dd2dfdbb677f92f78240234fda6a5a5c5deba078498779a92b6792d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/manifests/vinayak.json",
+      "bytes": 2887,
+      "sha256": "a86568742656d76ae9e13acd9339c15a24ea7c2aa8649fa7fd21ab42fe63c8ff"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/manifests/yn.json",
+      "bytes": 5757,
+      "sha256": "d309c8bbafd11f47f16afa9c925ad354ca77b1817cf73bf3f5df09bbe829aa46"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/paytm-business-mark.png",
+      "bytes": 21557,
+      "sha256": "8c78d2404cf023bcbe3fa3825cc7422b70661480680b76795371fcf4c9e97e9d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/render_android_video.py",
+      "bytes": 34654,
+      "sha256": "d6a88ef0e0a0f4095ca113887b7119c86bf27085303af58619cacba05507d075"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/wallpapers/jaipal.png",
+      "bytes": 2402924,
+      "sha256": "f699ec374bc37988e64d0cca02a7ddbef1174d061ce46c1d27f95bc85a319d74"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/wallpapers/merchant.png",
+      "bytes": 2155025,
+      "sha256": "5569f6c34beb4a55be547aff24290facfc469845e2c91425b236470fc4e128be"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/wallpapers/vinayak.png",
+      "bytes": 2298982,
+      "sha256": "969e8bf0ebc84de5b5595a56acb3368ec4613624678304d3728f6de205578d01"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/android_v3/wallpapers/yn.png",
+      "bytes": 2733830,
+      "sha256": "677fa657d0c5505a0082e06eb81d66086cb3019b9205e2e9116e5e25b77b5f0f"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j01_balance.jpg",
+      "bytes": 47699,
+      "sha256": "bdd887d853add347fb2374956c7f657ebb9f31ca9c7b40994efa54d11030ae2d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j01_balance.json",
+      "bytes": 64,
+      "sha256": "a90f76bde2149b419a8507aa6e8988d42d440cfec9e863d5d058e71346c4428c"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j02_choices.jpg",
+      "bytes": 47395,
+      "sha256": "9e3a9a666c4d275b8a29cc38d5f72aa1b3d6efe545339f361cd452c99185e7f9"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j02_choices.json",
+      "bytes": 95,
+      "sha256": "f98e9af2132b76aef846587d26273c1d898eca1b5d981ac12ccaa08d658442ac"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j03_claim_empty.jpg",
+      "bytes": 27601,
+      "sha256": "f47e9cdbf3e4ecb37ccb764edb741527002a08f2b53dd726c6db20c3638e929a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j03_claim_empty.json",
+      "bytes": 72,
+      "sha256": "7b187dc5910e66f5d86ab21bc10462717a1e734bef01f609418ed5912070cb01"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j04_claim_filled.jpg",
+      "bytes": 31407,
+      "sha256": "0acee4cb09998d2994d3a70e04b4ea7876bb341d062f4031417a5be57eb9b79c"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j04_claim_filled.json",
+      "bytes": 98,
+      "sha256": "feaa11028820f508abc62d8e927978961bd505fc5b80b1d17557a1b905ce67b0"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j05_verify_top.jpg",
+      "bytes": 46476,
+      "sha256": "f445362d127634572bc3a22d760ce0ab668a438973a8ba5eb3fecf091f1d0c8a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j05_verify_top.json",
+      "bytes": 70,
+      "sha256": "d05b6e5b4f31c9fd82c28be268b7db5fbe4f272589c26d4f44c6e87112a2c1ff"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j06_verify_reply.jpg",
+      "bytes": 44430,
+      "sha256": "4404097b47c145688ccfefe7719c9f5a2a7124200a8dc5b204b139693ab2f9a7"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j06_verify_reply.json",
+      "bytes": 74,
+      "sha256": "b8f1cbc520523e07b60c186843e716e0efcd90f92399d04091974abfe92b4b29"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j07_settled_top.jpg",
+      "bytes": 45449,
+      "sha256": "12394db46d7f073aae25526d22f802dd80fba986016bcfba4a7f910206e0c93a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j07_settled_top.json",
+      "bytes": 72,
+      "sha256": "f626369bdbd2c19a78041fbe7eae36c31db96fc32334d8b414c95831cb951f4b"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j08_cash_receipt.jpg",
+      "bytes": 44437,
+      "sha256": "fec256c2a2a8037e788bff15f41c181f3e3c9ba4bc6ae59186c4586f8da54cad"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/j08_cash_receipt.json",
+      "bytes": 74,
+      "sha256": "56ebcc86332aeeaea1e1f867f6917e1d4c1506e2667ac4a44d59967003056d57"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m01_home.jpg",
+      "bytes": 34749,
+      "sha256": "7b54cad19a31fd0bf0753cadc538cdc9d51e365f4938e66705137b3b1823f39e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m01_home.json",
+      "bytes": 58,
+      "sha256": "b330afb072693d2732c24dcabe33c9f2f5411225162580dfad9df46c91c0b312"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m02_open.jpg",
+      "bytes": 38460,
+      "sha256": "24e8215919f98cb58ae5a51056e27b67f04cdfe32f6b4c1aa4d0906f3f6aad26"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m02_open.json",
+      "bytes": 82,
+      "sha256": "c8419f7b00e4eb0679a56b20f646c316a3378e9e73cb6b5a794794482e4baa84"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m03_off.jpg",
+      "bytes": 42994,
+      "sha256": "773f8d8623005733539eb3b3bb4c5e34cacc26310f7e769610881716ef223ce1"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m03_off.json",
+      "bytes": 80,
+      "sha256": "84147f249eac4d36ba8cd38a460bf42f5ba13eaac41018276e0d2f4b9729ee20"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m04_setup.jpg",
+      "bytes": 39260,
+      "sha256": "6ae72b8305e74b23e78ed24eaf8f2e8560786adfd2857b4f1b7c4a86fc9b0e72"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m04_setup.json",
+      "bytes": 84,
+      "sha256": "9330ecfe8f324fa9152a6c2ca7e248e06784eabae1dd9326655ea7f70e0ae265"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m05_enabled.jpg",
+      "bytes": 42908,
+      "sha256": "05a4b2b7efa59b01d3a4052a22a5dd429c5ca570b82863fc806f9eb937aac6cf"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m05_enabled.json",
+      "bytes": 86,
+      "sha256": "a95d0100903d9c4df43496ee75edf0932301c3103f1921359cf0f7cab9ecea19"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m06_customers.jpg",
+      "bytes": 31545,
+      "sha256": "e229ff9f6adc041a69adeed682e534951448aa3b9dcde7997fbf329cab91ab70"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m06_customers.json",
+      "bytes": 89,
+      "sha256": "87bd6fad6d5b4a6ef6d98ceda3d616d011b3bae99a4167945e8f04c0a5c3b2ee"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m07_permission_needed.jpg",
+      "bytes": 36733,
+      "sha256": "288a214426a7ae1ca785926a0ecb165f186363725c4e0dedbfdf3b11651c0085"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m07_permission_needed.json",
+      "bytes": 84,
+      "sha256": "072818c89431d2870d19ddd949f031c1821d61f86237b516272d1334cb613e63"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m08_preferences.jpg",
+      "bytes": 38589,
+      "sha256": "872dc9308ffadd73e65cb5d313923b427e85c78d062f8942918c410d00b3dcb1"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m08_preferences.json",
+      "bytes": 96,
+      "sha256": "706208c61a5951d977ccd28763f47b887be734ebd71719317037eb3b8181147c"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m09_permission_empty.jpg",
+      "bytes": 38631,
+      "sha256": "37a64cf4f286a7d8cf14eef2828e8fc5b00332189856d20cd392ac0320a20054"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m09_permission_empty.json",
+      "bytes": 82,
+      "sha256": "33b716f4b260cdd6315e76395adca8f89f62ae15d61360fedb0a3b41c43d081a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m10_permission_recorded.jpg",
+      "bytes": 39261,
+      "sha256": "6be2ffb9a7639de2489139852a0ba024462e90c95a020ba69f085d6185894574"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m10_permission_recorded.json",
+      "bytes": 112,
+      "sha256": "d719c2d54dbe3b53120ec4b3d736a6decce69ae580caf02a9997f7ff8c039671"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m11_prepare.jpg",
+      "bytes": 43867,
+      "sha256": "eb909f7b7ca4efb554cd865879a7bfce94edd4a2cb4d4f2f442513db015bcaab"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m11_prepare.json",
+      "bytes": 88,
+      "sha256": "dc22ee05f637695de398cd2d199a65f0760c6d70d6ec185ad4d4f639666254f9"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m12_yn_draft.jpg",
+      "bytes": 51607,
+      "sha256": "238962d7adf050eda562b3c368a4105297c50d00b9e7b74564ea15652aef24b7"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m12_yn_draft.json",
+      "bytes": 90,
+      "sha256": "2c72c6274f4047353f36331321adcdb68824d0bbed920817ae14bed389e20eaa"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m13_vinayak_draft.jpg",
+      "bytes": 53629,
+      "sha256": "da166c821d178a5312a2ce2712ff27cb1f5760a2de5b9f8cb4feec6177a02005"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m13_vinayak_draft.json",
+      "bytes": 100,
+      "sha256": "411b3d9a94bdcb424002509f11f7bd5fd8b27a43afa08c58a69107772a986551"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m14_jaipal_draft.jpg",
+      "bytes": 52951,
+      "sha256": "db9ce1aa66d7cfefb9415e3812bf63b8875bd227a85553e7fce5b3e533627840"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m14_jaipal_draft.json",
+      "bytes": 98,
+      "sha256": "26ae4fbca5ecc7f7e159a74faed704cee77559cb028d4bc5bdac5922794bdad2"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m15_replies.jpg",
+      "bytes": 32216,
+      "sha256": "6c6811f7f226713b9cb149fd289657804a46d0bf0409eb99433567a9953d1c21"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m15_replies.json",
+      "bytes": 86,
+      "sha256": "0d6781a38b01a6e88e4df9b97f9ea47babaa850ca3c771a9c712ea790f9ee4b7"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m16_yn_proposal.jpg",
+      "bytes": 34568,
+      "sha256": "4d6135b3ad286587757c3ea154d0b86108f7c2dcc792a219dbc98e16f830f642"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m16_yn_proposal.json",
+      "bytes": 72,
+      "sha256": "a1afb4451df9869b066b1624555df9826fec7a8fbe8586e14286b639243a1ed9"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m17_yn_reply.jpg",
+      "bytes": 49067,
+      "sha256": "60cd3c93c15f303421a7525af8fa34bdcff4af3fc40b669b1c01769bbf6dbb98"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m17_yn_reply.json",
+      "bytes": 66,
+      "sha256": "0ddc6f9f8be7f38dd565a69f0f43b9240d01596bb5c5fb238214374db594b1bf"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m18_yn_approve.jpg",
+      "bytes": 36790,
+      "sha256": "5382b8ea3252d2d5e54bdd2eabffc2a7415cb131f9d45e90ed66b7fe1943ca21"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m18_yn_approve.json",
+      "bytes": 94,
+      "sha256": "29f50e9b4303fa06f5a462a74b98cc29c6c2a96cf9a26a4f413f53b65b30cf95"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m19_yn_approved.jpg",
+      "bytes": 34138,
+      "sha256": "dfc460ede0beeee0726d4c0c636970f657a366aad81d31dfc581525ce1174738"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m19_yn_approved.json",
+      "bytes": 94,
+      "sha256": "e246aa550d512458640a4a521f26f77454dac0b60cc89f2e7c96785d1f16be09"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m20_vinayak_select.jpg",
+      "bytes": 32142,
+      "sha256": "cba9d80988047b60aef0262df669137807bea05fd7da6d0301f88fec34201854"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m20_vinayak_select.json",
+      "bytes": 99,
+      "sha256": "53be60d5c8702d5b879b414b0522305825caf3e36b5e96e45024238c5a3324ea"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m21_vinayak_proposal.jpg",
+      "bytes": 35453,
+      "sha256": "b4e4900231640bde2adcdf97abb5a2c84b8bbd1e021148342a4c7861a7c3e7a4"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m21_vinayak_proposal.json",
+      "bytes": 82,
+      "sha256": "9863dbe8e0de639d664d9ae12a6b07bcded154b485861b128fbe31de3055b10a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m22_vinayak_reply.jpg",
+      "bytes": 48138,
+      "sha256": "ac039f19ef89521ec027284051d7460c9c2616df68d4afa84f107e35fd903534"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m22_vinayak_reply.json",
+      "bytes": 76,
+      "sha256": "06d0aba471ae1c0e1db4e7b5b4a165a5beecd201e74dae40de9b3efc8e321210"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m23_vinayak_approve.jpg",
+      "bytes": 38289,
+      "sha256": "ff3879efbf80c65b218ec61913c38411f1e70df8f5b892d8d79055e3db9b307f"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m23_vinayak_approve.json",
+      "bytes": 104,
+      "sha256": "825c3ea4dc1e2225d3121d5b37bf3a4cadac76729edbe091fd78d040e9d51943"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m24_vinayak_approved.jpg",
+      "bytes": 35254,
+      "sha256": "4d91aa2de5ab9149dccaa4c95b2cefcf0986659985d651607cc73903147bb167"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m24_vinayak_approved.json",
+      "bytes": 104,
+      "sha256": "06ac474c8705de4d4b880f17ff73de2e1011eda45393ec77e820f16a84edf008"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m25_jaipal_select.jpg",
+      "bytes": 32119,
+      "sha256": "7cc2c04004034ccec543c30994564eda28e3402314bd83ed2713876fb1ad4d13"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m25_jaipal_select.json",
+      "bytes": 98,
+      "sha256": "1553d2ca4134fecbd75086a80860c60fdb5c38d531e130a1da268111eaa1c1ce"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m26_jaipal_verify.jpg",
+      "bytes": 35949,
+      "sha256": "c4754f35242c745b370f96cdda1a8e8480d0b6c16ecc1e9178976c6f28f80b99"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m26_jaipal_verify.json",
+      "bytes": 76,
+      "sha256": "baca5bea4da2320b1c56df4b27ece1bab3d2c372e1b2070c6e3c105a07bc675a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m27_jaipal_claim.jpg",
+      "bytes": 48328,
+      "sha256": "fbcd96c78e8e09b22df3058a7d1472169d68ee955a2c026a93d82936c34b5c8a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m27_jaipal_claim.json",
+      "bytes": 74,
+      "sha256": "2903d73f4f6133378269507319f4bd9179d802cb03bff83262a054c87f9dbc32"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m28_record_cash.jpg",
+      "bytes": 37986,
+      "sha256": "bd4d7cedefae83bfaaeefdb6ac53590bb9fa44997eae2e37a7d034a5806670ec"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m28_record_cash.json",
+      "bytes": 99,
+      "sha256": "41e622409a14758d92856f46afecab82c52236e5cd1d9dfbfe594805dce1eb5b"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m29_cash_empty.jpg",
+      "bytes": 29389,
+      "sha256": "76496c8e959a653ecee8525f938dd5f989ff7134b4b62defaf597973e60b532a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m29_cash_empty.json",
+      "bytes": 70,
+      "sha256": "cae846683a1e855688dbe8f135b6872be54d243e1bd383b241f8593c45dfcdb8"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m30_cash_verified.jpg",
+      "bytes": 33135,
+      "sha256": "3269201525f3ad336911cd77bf8c45f52687dcc8a99f2080feea84e4e3077ffd"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m30_cash_verified.json",
+      "bytes": 100,
+      "sha256": "ff28cce493bb242e0875e2f613e9b92a9113c055ff24350437a9248b59145d92"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m31_jaipal_settled.jpg",
+      "bytes": 32327,
+      "sha256": "e1b441f3630b2bf8af6c5e7b4c77b4d3aeabb5583b9cdd2e383a6a864c8612bb"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m31_jaipal_settled.json",
+      "bytes": 78,
+      "sha256": "e789d4080f55dd9a254c5f11a04646844a1749a00c409b4b50deaeb9e7c5370b"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m32_followup_top.jpg",
+      "bytes": 43601,
+      "sha256": "ad15ac7700c6595f34e365c0ec278693158d5105883596d56bd59c8607d81807"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m32_followup_top.json",
+      "bytes": 74,
+      "sha256": "e1ffed097597e826b64631d8aa743df69018c92a70d42616af407d07d9817f4e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m33_followup_prepare.jpg",
+      "bytes": 44499,
+      "sha256": "45b6705e433ce5e8f50e49104a1b3f95568b23835ec031eca748b163741ebb7c"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m33_followup_prepare.json",
+      "bytes": 106,
+      "sha256": "2be7da00dfdfd7daea497214b2abda1247aa6a67b1aa5a029a8886c47a7ac66e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m34_followup_draft.jpg",
+      "bytes": 51076,
+      "sha256": "63b0f50a7b73b8483a3be7f5aa36bff2ae75d531eb280db59dbcc65a430d463b"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m34_followup_draft.json",
+      "bytes": 102,
+      "sha256": "de116ae5ea5a96a253f0ec1d3577bd54e461811272115eef0d5b2071bb31b9cd"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m35_final_overview.jpg",
+      "bytes": 43564,
+      "sha256": "15db9b76a15294262e1b24b88bd40e4a24a3bfc4cd6d235ff95c1f39c744f1b3"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m35_final_overview.json",
+      "bytes": 78,
+      "sha256": "f59387662d12dad9ae3b27d533e18fb12a0794eab7d74f72700dad9a45bb8bce"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m36_finance_open.jpg",
+      "bytes": 44407,
+      "sha256": "b9274202352fc8182b9d1b5178ebda1e192291ee1d1a704c9582289c573d71bb"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m36_finance_open.json",
+      "bytes": 98,
+      "sha256": "0426a3c13384d771b08956148112d30a673f0fafc3c8754fcb77be254debdd4d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m37_finance.jpg",
+      "bytes": 33051,
+      "sha256": "0bff1fbb06f7dd705636cae51d857d19ef83ebf9d794b002fd29f13c4c103800"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m37_finance.json",
+      "bytes": 79,
+      "sha256": "da641cb24c2805ec59315197163b8eb91cebc0424b77ed397185c20b51e69bee"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m38_final_customers.jpg",
+      "bytes": 30907,
+      "sha256": "ff120caee1447159927061f1ff95a6efdf7fd17706d375286b34aaffb5f40eaf"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m38_final_customers.json",
+      "bytes": 102,
+      "sha256": "d5804576046ea411d6330be07f7e28d5832f6149067fe841b5e24525b9252c45"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m39_activity.jpg",
+      "bytes": 39202,
+      "sha256": "723fb6ccd2e9010c5f47e61664c36c152f67bc73d52303aff671c63509c836d9"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m39_activity.json",
+      "bytes": 66,
+      "sha256": "7488541d1fb439a606300e2304a44c3f8fe036bb92c95717ad4735d373cca333"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m40_activity_followup.jpg",
+      "bytes": 46692,
+      "sha256": "8d4d3c08d6eb39ebb5c7cec4faee4435b6080f3035d89d58dc405eda5091bfe5"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m40_activity_followup.json",
+      "bytes": 84,
+      "sha256": "f17e8a4591ab76e42861e603e3bde7d1323100de0e7b81d4f73ee3ec6bccd9ad"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m41_activity_payments.jpg",
+      "bytes": 42530,
+      "sha256": "8bf9b37891ec6b36a1d92e65702290bc58e13dcc33d85609200e3bc778aaa204"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m41_activity_payments.json",
+      "bytes": 84,
+      "sha256": "e206e37fc4d3ba6b4959772ed7aceedf9e268385f5b994a30806c3e153f66bf0"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m42_activity_cash.jpg",
+      "bytes": 44987,
+      "sha256": "aa28b5e635d8a7270fb2ae6411189cecafd3775097ee9566169ddb96f6209e29"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m42_activity_cash.json",
+      "bytes": 98,
+      "sha256": "5c0cac85b042177f92caa98e593fc280781e56ea1f5f4bb95e37fa689a50ff46"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m43_bhai.jpg",
+      "bytes": 53058,
+      "sha256": "58490208890323c2fecb5a61f664a8246e389c204c2c7a3ca847df0373d6befe"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m43_bhai.json",
+      "bytes": 58,
+      "sha256": "42bee43df0dbd7dfe1127910f37faf00120642d8c9d845de7401d480a71d7fc9"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m44_summary_request.jpg",
+      "bytes": 40443,
+      "sha256": "4e1159c7423d839cee9e102c788f75d9002eefd033d271323d60e3b6b766b5c1"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m44_summary_request.json",
+      "bytes": 109,
+      "sha256": "4f242b9b9cac4194a82b8aa47a03d16b7abe1b940da6123767601641daa47e1c"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m45_summary.jpg",
+      "bytes": 41171,
+      "sha256": "073994dc4e4f7cd11440ff66148e0120d8816488205895134aefedf1c8792ece"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/m45_summary.json",
+      "bytes": 64,
+      "sha256": "361aa5e164e443c7a4e7c8c860f29c40b72fd3ffacd13962196e7176777c1dbf"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v01_balance.jpg",
+      "bytes": 48119,
+      "sha256": "f8ba8ee5681d2dbeda668e3b14d1b133b28f09b659b1fd3b9c54ace58fa5955e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v01_balance.json",
+      "bytes": 64,
+      "sha256": "301ae4607701d091ea8856deafc3e74802d93b2c41112f4c99d94eb88cc93bd6"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v02_choices.jpg",
+      "bytes": 47571,
+      "sha256": "6835e053fad0d1e07b5651c58c92ed13d1b1ad17fd88e8c7b2bb8c62274130fb"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v02_choices.json",
+      "bytes": 95,
+      "sha256": "3a54b59a82889ba734a12c8a1130d4338c9fb4cc13f62230d55bdb53622e4a9e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v03_promise_empty.jpg",
+      "bytes": 28921,
+      "sha256": "b89108ec7d85a12865dc5ac86fd90ba4ebee3d77bca6a09e77b04fb788244583"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v03_promise_empty.json",
+      "bytes": 76,
+      "sha256": "f66b25aa68e6a2bfde7eb6a7b3183a9026c4cd85b524fa2f3e95f2157f66ddba"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v04_promise_filled.jpg",
+      "bytes": 35337,
+      "sha256": "78c609a9fb26a16e7da8237b79b1afe8f6a57ed665d52259e15474f113f3e77e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v04_promise_filled.json",
+      "bytes": 102,
+      "sha256": "a3a121d2d6a4b1fd8463d8dd42802377b913d120b3563cc8c6624aceadee11e6"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v05_pending_top.jpg",
+      "bytes": 48285,
+      "sha256": "9e2714dfe8331a150a04d73b0555a7556b849410529e8c7b7ca695c119eaa103"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v05_pending_top.json",
+      "bytes": 72,
+      "sha256": "7f488e5211e0c82706b40f02cd3d00c4606e18507c13e4c033e42ce1ad95f27e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v06_pending_reply.jpg",
+      "bytes": 45044,
+      "sha256": "0285ea283583b89bfbd9c3a3f3483ee173ed4b0e0dd3880cb4cc4d970e29bb21"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v06_pending_reply.json",
+      "bytes": 76,
+      "sha256": "51ef6d9833991f93a5a2e7a0c5b6a21a7dc5918406edee6ffd82c1f6e92069e7"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v07_approved_top.jpg",
+      "bytes": 48368,
+      "sha256": "311832b3058f4aa46fb4a2a04496e5f39e333c4cf63bbca7bb3c4ec8f047f979"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v07_approved_top.json",
+      "bytes": 74,
+      "sha256": "9a2cc9ab8ee4f47e0aa8e5ca9789459833797b0d6f058f3062b3875464cbdba8"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v08_agreed_date.jpg",
+      "bytes": 42563,
+      "sha256": "a036c707d95698de1f9c7a053f0b7de5ec4a2803669a8ec370795b6ec00fab6e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/v08_agreed_date.json",
+      "bytes": 72,
+      "sha256": "d9d28f501a44a19e3338cb5322d1161472406a2426b8d10ac3a4fc4c9a3dde66"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y01_balance.jpg",
+      "bytes": 48571,
+      "sha256": "341ba11f10330b50c1bae85db6e4213bd5f4f3ed6c122f7ef6addc2a88f84c47"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y01_balance.json",
+      "bytes": 64,
+      "sha256": "cecd6730a1ed42ecc1acc8f12635509267ce2650248c787ea78677bdc3522f1d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y02_choices.jpg",
+      "bytes": 49814,
+      "sha256": "c8adf51089d6099759c875379b0355fd4471972cbe2fa798fc28d1c8476e3b7e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y02_choices.json",
+      "bytes": 95,
+      "sha256": "5089248737f5352ce3640add9082b7daf0216e5b139550ca0b7aa92dfb8b2dd8"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y03_split_empty.jpg",
+      "bytes": 34736,
+      "sha256": "4c79e1b277c04fd247bba14c2311a3a475be69b1dbdaaef34c5c3b25e73172f2"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y03_split_empty.json",
+      "bytes": 72,
+      "sha256": "ee96f772da8baa3f07700b1aa524ae917dd5e343f5693e3c8b6f20e3dd4a42b2"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y04_split_filled.jpg",
+      "bytes": 42092,
+      "sha256": "bc08893f68385e2af2fa76a50705d9c672b918ce018bc332a371e6e16c29207d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y04_split_filled.json",
+      "bytes": 98,
+      "sha256": "3c063590f2147c268649a7704fc2bfe3213847ad1fdd91c8cf33ec4893ad0e42"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y05_pending_top.jpg",
+      "bytes": 48026,
+      "sha256": "f6115739a45d252592ccb83fab997a3172eef8f2a990c109aabded9fccaef12c"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y05_pending_top.json",
+      "bytes": 72,
+      "sha256": "cbf7bf29a97824d7d4fbb90aad0c813bf73eb3851ce338b71b0eea11abeb6a29"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y06_pending_reply.jpg",
+      "bytes": 45044,
+      "sha256": "112fcb468e82c6071eee0c07e1d08d3c46062b4941ea3b79b0d8884d458daa8d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y06_pending_reply.json",
+      "bytes": 76,
+      "sha256": "83112ae9702ae19c381c40468842cb2935d003e6970c3530c9eedadc531a3d4d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y07_approved_top.jpg",
+      "bytes": 48096,
+      "sha256": "b0b5279bd09cf75bfbb769d1f90f31ac3df3a5b07603db9c50c92f380d3758a3"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y07_approved_top.json",
+      "bytes": 74,
+      "sha256": "3a18483b424e572f4d55ab4cb553eec476cec61b804b6d9ceca23d08d6df98a7"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y08_payment_request.jpg",
+      "bytes": 44243,
+      "sha256": "5ad0f143117835a2977f07e39058004fba5018f43ffc4b2c9a93c3fd0d8bcd48"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y08_payment_request.json",
+      "bytes": 104,
+      "sha256": "c988b120962d7384dfe8270e57b7e3da334c60382b180de15546d90bbdece0d1"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y09_confirm_450.jpg",
+      "bytes": 27413,
+      "sha256": "574d310e9372bdb500758d194514a8b61a66d88d0fd1c734527f932993daa9aa"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y09_confirm_450.json",
+      "bytes": 96,
+      "sha256": "2aa778e4bf99e95ef12df105cc0d198adf27ba122fe6d39022f340e39bea2cb5"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y10_processing_top.jpg",
+      "bytes": 48221,
+      "sha256": "870b9a2015a5adecf731148ea4cc37c995a43356c02c28f54885cd3933831baa"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y10_processing_top.json",
+      "bytes": 78,
+      "sha256": "c21bf87c9abc10ee73415e07ffd19519e8342da72d6cc495c1d83880100037f9"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y11_processing_request.jpg",
+      "bytes": 43344,
+      "sha256": "ce46bc098c859c965eddf6480825b119c12a210851cc5bf68ed4e3cb2e8efc50"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y11_processing_request.json",
+      "bytes": 86,
+      "sha256": "14df83365f160ed5684eb0e9e0eeeadb99451e1bffe5bc8b64cb11fd08703c2e"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y12_failed_top.jpg",
+      "bytes": 48024,
+      "sha256": "05a9a48bd8a40bd9a705659899baeacf0cebe9d9d2d021e6635e247b27b1227b"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y12_failed_top.json",
+      "bytes": 70,
+      "sha256": "1567f19a5a14aa8376173bd9e4872c1f253227d5696bb3667f5590c63a12cb7a"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y13_failed_retry.jpg",
+      "bytes": 42769,
+      "sha256": "62ed56d7825ded91ae938d11c14bdf2c8aa11275d3cfc93625c8953b3ce5c01d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y13_failed_retry.json",
+      "bytes": 98,
+      "sha256": "896eecce83db58ead72b0e35d8200adf6024db9360692b21576284986cb7d5a4"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y14_retry_confirm.jpg",
+      "bytes": 27413,
+      "sha256": "574d310e9372bdb500758d194514a8b61a66d88d0fd1c734527f932993daa9aa"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y14_retry_confirm.json",
+      "bytes": 100,
+      "sha256": "84a4e3d298e729bfedb68a1f30732cf4a325652558f3724986e1f9bf3beac7eb"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y15_retry_processing.jpg",
+      "bytes": 48221,
+      "sha256": "870b9a2015a5adecf731148ea4cc37c995a43356c02c28f54885cd3933831baa"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y15_retry_processing.json",
+      "bytes": 82,
+      "sha256": "7f387e8acc0460ee76f30e35c5b9bee0fa8360955d3088c53406bb50a6e4f8ac"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y16_partial_balance.jpg",
+      "bytes": 48047,
+      "sha256": "e5d8fd265d14e7b77577bd11ec200bf7df6b75ec42816aed10a4afd6c3d94d54"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y16_partial_balance.json",
+      "bytes": 80,
+      "sha256": "8ef75d88c0e1ec0e0aa7b08f4237b20cfcdd076d813fe1e213a9e77fa846b095"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y17_partial_receipt.jpg",
+      "bytes": 38257,
+      "sha256": "7a1b65db37a1ef8b33a9b5f3095c65294804f7dc5be7fd1e3af134deef3d4bf3"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y17_partial_receipt.json",
+      "bytes": 80,
+      "sha256": "ffd579a1ae95d79b3cf7702388ab7f1d6244b49d195e56d74ff4f65c7b88415d"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y18_followup_balance.jpg",
+      "bytes": 48448,
+      "sha256": "5e44a89282393749b668cb3d5e66fe028bc9a893cbda45b4313e18e94cc18ad1"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y18_followup_balance.json",
+      "bytes": 82,
+      "sha256": "9a327347fb85c50b7cde90ef9f83bbc5b9fba3fdffe4e112d9217f05f5dd1fe1"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y19_followup_request.jpg",
+      "bytes": 42402,
+      "sha256": "d1f2a4b131f337bfe0460fc8b4a4023a3c909c4a99a4698e8e8bb64c88a6f72b"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y19_followup_request.json",
+      "bytes": 106,
+      "sha256": "b957d420b66113f244c6026d034bf7ccdcb904909fede67489f1f5bf4b8aaf11"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y20_confirm_400.jpg",
+      "bytes": 27214,
+      "sha256": "3439a2c984b1c4150deec950d5bc350e37be4230a8215637e2dc4810eb83db63"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y20_confirm_400.json",
+      "bytes": 96,
+      "sha256": "492324769c23675405e46d5632c37bd858239f6c2d52b3777f8eeea2495d14c5"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y21_final_processing.jpg",
+      "bytes": 48575,
+      "sha256": "d9e6b44b647ddf842bb1370b12a27cbc2820367ecfc02500fd0a0523605a52ac"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y21_final_processing.json",
+      "bytes": 82,
+      "sha256": "5f626ef64216f7e58d2003cc9b4fcb5450b875ffb1a1439bd748aa1f56062a76"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y22_settled.jpg",
+      "bytes": 47249,
+      "sha256": "baa69e131844e4fb047211d0616140acefd60b933d1b9ed944ee2ae7f8b0dd04"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y22_settled.json",
+      "bytes": 64,
+      "sha256": "295b554f24ba0733f4315ab263f0928afa246fb3681afab66a5e29f6479bf7c8"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y23_receipts.jpg",
+      "bytes": 42572,
+      "sha256": "f287f361f3dcab5a34a88f3d97f37b2418ecab905bdfa951dc282d0e63e2f115"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/captures/y23_receipts.json",
+      "bytes": 66,
+      "sha256": "a6dd9e3ef29b811e409685f0a5539a04bc7d56e865b6bd22b10452a493d85103"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/render-source/renderer-fonts/Inter-OFL.txt",
+      "bytes": 4376,
+      "sha256": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39"
+    },
+    {
+      "path": "05-Demo-Videos-and-Wallpapers/requirements-render.txt",
+      "bytes": 30,
+      "sha256": "c07ff256a990ca5cecef380d906f1f066aca761a5095f2c664e3fad3b40d4949"
+    },
+    {
+      "path": "06-On-Device-AI-and-Model-Development/Model-Development-Plan.md",
+      "bytes": 4152,
+      "sha256": "05029f1ef9c6cfa03cc58c56de0bbeb5f7cbe446dc676aed477676c499d22c5b"
+    },
+    {
+      "path": "06-On-Device-AI-and-Model-Development/adapter.py",
+      "bytes": 227,
+      "sha256": "1e03b654e20fd0cf851bb3f9c39a6f395150c3adc70580f167d42dfa09b81e6c"
+    },
+    {
+      "path": "06-On-Device-AI-and-Model-Development/benchmark-template.csv",
+      "bytes": 225,
+      "sha256": "910ebea11ba248a8f82d6ffcee1041cbbc502bbf2f704242ef6833e769ca4a4d"
+    },
+    {
+      "path": "06-On-Device-AI-and-Model-Development/evaluate.py",
+      "bytes": 3353,
+      "sha256": "c8c44f42653e8aac10a74d8cd72dc3f418129922bf6854a61c9b16e8c121ac50"
+    },
+    {
+      "path": "06-On-Device-AI-and-Model-Development/intent-contract.json",
+      "bytes": 641,
+      "sha256": "73913bb03726aac7ae30f25100e5b27167dabbec3cdf231ea5ec6655aa61c3be"
+    },
+    {
+      "path": "06-On-Device-AI-and-Model-Development/seed-evaluation.jsonl",
+      "bytes": 6757,
+      "sha256": "c0fea6eb2ba4cde9ae50adbc8d1d2b7f83e6e6d337c5aa7395373a626f25598c"
+    },
+    {
+      "path": "07-Technical-Architecture-and-Integrations/Architecture.md",
+      "bytes": 5255,
+      "sha256": "659058b73c3bf26c49d6ab90a946d6cf8c98eeb4c5f373aeeb1710e613f0c457"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/Edge-Case-Matrix.md",
+      "bytes": 3712,
+      "sha256": "ac2f2b87839649c2bfa5dc03e97094cd83c18f6889ebfc914faa964c189f1ea6"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/Verification.md",
+      "bytes": 1805,
+      "sha256": "aab0e79cdd0144103dc4b60c5da9359f86efabf3ace79397a157bdff4f523cf1"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/current-ai-harness-results.txt",
+      "bytes": 1170,
+      "sha256": "5327b7a749ec4f435ec26e3b7b5ce0b357210c1eed424ed965fc4ca2a85fd357"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/current-engine-test-results.txt",
+      "bytes": 2257,
+      "sha256": "4af4875e7e06e171af70b96b68ab4d547730d107b93870cca54dc169f2426856"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/current-inventory-results.txt",
+      "bytes": 1109,
+      "sha256": "9746d87c10fcdd903409b5b25b952dcc01750d017983cf9531cc3ad66f248205"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/current-legacy-test-results.txt",
+      "bytes": 1337,
+      "sha256": "3114622132ae5c71e86c4dd3f38346d693ce75ed1135ea2d4a26cdbcbea2c1f7"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/mobile-engine.test.cjs",
+      "bytes": 5891,
+      "sha256": "f59791b08f3bfa537eb7355af2ec67484c7935ff299e9e3e482e68448ae8b6ec"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/SCENARIO_AUDIT.json",
+      "bytes": 28327,
+      "sha256": "f2725bdfdfae35e2d495bb9f4954c7b5e04bea73f8194bd78eb3e3259d0bbb3e"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/customer-final-validation.json",
+      "bytes": 1395,
+      "sha256": "5aa16f54f763453abe3eab273f392cdc7566f4d472a2e64e9210d00d11e42aa2"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/engine-test-results.txt",
+      "bytes": 2318,
+      "sha256": "0fa2bc2b6d38dc56f85c2d0071685a0c92b6245db942197ca145d0a2f5e1cb8b"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/final-ledger.csv",
+      "bytes": 321,
+      "sha256": "cab18f271e958a51642505d0cffe7bbd09cb9a0ecbf14cec4f08cbdab9c77603"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/final-log.json",
+      "bytes": 22511,
+      "sha256": "c91f4ffa2b76a8a787842b7398a2fe52bb3af79227ec4bcf56752c6ced129a90"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/frame-audit.txt",
+      "bytes": 4287,
+      "sha256": "d0cdb698628008298517728820127c52850bda0d65b5fb7515976bdba2b25691"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/merchant-validation.json",
+      "bytes": 1455,
+      "sha256": "76dd480dd1e6358ea22fad1312b1727bd470ea9296ef16f70ed5741428bfa57e"
+    },
+    {
+      "path": "08-Testing-and-Edge-Cases/prior-evidence/yn-final-validation.json",
+      "bytes": 420,
+      "sha256": "aa2346f8669164ba61ebe8ae95390b2df5f61a2a53847e01a74d312ebeb49310"
+    },
+    {
+      "path": "09-Development-Roadmap/Roadmap.md",
+      "bytes": 2870,
+      "sha256": "4fbeda3f3b1867209398d30c8851714398694dc96d4728fd14c30c8ea1114ceb"
+    },
+    {
+      "path": "10-Pitch-and-Presentation-Materials/Current-Pitch.pptx",
+      "bytes": 943727,
+      "sha256": "7f2deaaeb7253a2a52e4ac34ce7f86afbce1d1c949084df4ce06d0aba7da4768"
+    },
+    {
+      "path": "10-Pitch-and-Presentation-Materials/Original-Pitch.pdf",
+      "bytes": 969184,
+      "sha256": "ff239d86b7fde14f81c9dfd6f87b53f0b1ebcd3e70aa426818f30ac7430d3a05"
+    },
+    {
+      "path": "10-Pitch-and-Presentation-Materials/Original-Pitch.pptx",
+      "bytes": 3397493,
+      "sha256": "9119cde2392491641fcba4c3d5ab7ba2198a4a8b07fa3d803a650206f9d549cb"
+    },
+    {
+      "path": "10-Pitch-and-Presentation-Materials/Presenter-Guide.md",
+      "bytes": 1739,
+      "sha256": "4347f1bf77bcb6c769e733a7f158c1edaed39946af7026a9858bb65233bf62b9"
+    },
+    {
+      "path": "10-Pitch-and-Presentation-Materials/build-pitch.cjs",
+      "bytes": 8185,
+      "sha256": "b24c5256cb268cb5ca623ec090b773bae928b29db99dc95a9ad8dad38b50964f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4696,
+      "sha256": "8c29964d55d4c35331f1283bbeba14159378723dcd909038765e486924725b83"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7305,
+      "sha256": "424608ed4699feaa1cc152de86799b5a0675c9adaef2198f3c2c876d31556457"
+    },
+    {
+      "path": "package.json",
+      "bytes": 510,
+      "sha256": "878cf836c705abdf3c425db33da3144eef82ec05bcbdaf3c07b6a9824d9053ee"
+    },
+    {
+      "path": "tools/serve.py",
+      "bytes": 590,
+      "sha256": "62abc66d0ead9d68ab9c36788e35df26b322aeae95cc126e63e90db6759b90e0"
+    },
+    {
+      "path": "tools/verify.py",
+      "bytes": 2600,
+      "sha256": "2b55997074fefb8b11b1ce9b51233a45d6b1bbe3690f9d8bd0a8d4b62108fafb"
+    }
+  ]
+}

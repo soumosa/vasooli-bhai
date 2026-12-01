@@ -1,0 +1,24 @@
+{
+  "duration": 106.8,
+  "bytes": 7681438,
+  "audio_correlation_with_original_mix": 0.999994,
+  "decoded_peak_dbfs": -4.498,
+  "notification_events": [
+    {
+      "time": 1.8,
+      "sound": "notification",
+      "gain": 0.9
+    },
+    {
+      "time": 76.3,
+      "sound": "notification",
+      "gain": 0.9
+    }
+  ],
+  "subtitle_default": 0,
+  "scroll_fallbacks": [],
+  "phase_clocks": [
+    "17:30",
+    "18:00"
+  ]
+}

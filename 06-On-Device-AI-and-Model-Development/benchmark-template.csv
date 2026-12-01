@@ -1,0 +1,1 @@
+device,os,runtime,model,artifact_sha256,quantization,context_tokens,max_output_tokens,artifact_bytes,installed_bytes,cold_load_ms,warm_p50_ms,warm_p95_ms,peak_process_pss_mb,battery_delta_pct,thermal_status,repetitions,notes

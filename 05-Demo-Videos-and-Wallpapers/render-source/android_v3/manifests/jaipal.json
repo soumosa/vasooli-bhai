@@ -1,0 +1,90 @@
+{
+  "person": "jaipal",
+  "title": "Vasooli Bhai · Jaipal · Android walkthrough",
+  "clock": "17:30",
+  "date": "Mon, 30 Nov",
+  "intro": {
+    "duration": 6.8
+  },
+  "sms_intro": {
+    "duration": 6.5,
+    "note": "A private shop update arrives by SMS. Open the simulated response link."
+  },
+  "comments": "Fictional concept demonstration for Sourabh ke Swadisht Soumose. Customer identity and balance appear only on the private response page. The merchant-review state change is shown directly; no approval SMS is invented.",
+  "scenes": [
+    {
+      "image": "../../captures/j01_balance.jpg",
+      "duration": 5.5,
+      "note": "Review the ₹600 balance in the private customer page.",
+      "browser": true,
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/j02_choices.jpg",
+      "duration": 3.5,
+      "note": "Choose “I already paid” to ask Sourabh to verify the payment.",
+      "browser": true,
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/j03_claim_empty.jpg",
+      "duration": 2.0,
+      "note": "Open the form for payment details.",
+      "browser": true,
+      "transition": "fade",
+      "tap": null,
+      "keyboard": "text"
+    },
+    {
+      "image": "../../captures/j04_claim_filled.jpg",
+      "duration": 2.2,
+      "note": "Type the details of the cash payment after the training batch.",
+      "browser": true,
+      "transition": "fade",
+      "tap": null,
+      "keyboard": "text",
+      "name": "j04_claim_filled_typing"
+    },
+    {
+      "image": "../../captures/j04_claim_filled.jpg",
+      "duration": 5.5,
+      "note": "Review the complete cash-payment claim and ask the shopkeeper to check.",
+      "browser": true,
+      "transition": "fade",
+      "name": "j04_claim_filled_review"
+    },
+    {
+      "image": "../../captures/j05_verify_top.jpg",
+      "duration": 4.5,
+      "note": "The ₹600 balance stays unchanged while the shopkeeper verifies the claim.",
+      "browser": true,
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/j06_verify_reply.jpg",
+      "duration": 5.5,
+      "note": "The payment claim is saved for Sourabh to review.",
+      "browser": true,
+      "transition": "cut",
+      "tap": null
+    },
+    {
+      "image": "../../captures/j07_settled_top.jpg",
+      "duration": 4.5,
+      "note": "After Sourabh verifies and records the cash receipt, the balance becomes ₹0.",
+      "browser": true,
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/j08_cash_receipt.jpg",
+      "duration": 7.0,
+      "note": "The ₹600 cash receipt remains available. The account is settled.",
+      "browser": true,
+      "transition": "none",
+      "tap": null
+    }
+  ]
+}

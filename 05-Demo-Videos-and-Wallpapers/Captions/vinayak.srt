@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:06,750
+Android home screen → notification → Messages
+
+2
+00:00:06,800 --> 00:00:13,250
+A private shop update arrives by SMS. Open the simulated response link.
+
+3
+00:00:13,300 --> 00:00:18,750
+Review the ₹1,250 balance in the private customer page.
+
+4
+00:00:18,800 --> 00:00:22,250
+Choose “I need more time” to propose a payment date.
+
+5
+00:00:22,300 --> 00:00:24,250
+Open the date and message form.
+
+6
+00:00:24,300 --> 00:00:26,450
+Type the request explaining when the salary arrives.
+
+7
+00:00:26,500 --> 00:00:31,950
+Propose 7 December and review the complete message before sending.
+
+8
+00:00:32,000 --> 00:00:36,450
+The request is waiting for approval; ₹1,250 remains outstanding.
+
+9
+00:00:36,500 --> 00:00:41,950
+The shopkeeper must approve the proposed date.
+
+10
+00:00:42,000 --> 00:00:46,450
+After Sourabh approves, the promise is recorded and the balance remains ₹1,250.
+
+11
+00:00:46,500 --> 00:00:52,950
+The agreed date is 7 December at 6 PM. The ₹1,250 remains due.

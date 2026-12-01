@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:06,750
+Android home screen → notification → Messages
+
+2
+00:00:06,800 --> 00:00:13,250
+A private shop update arrives by SMS. Open the simulated response link.
+
+3
+00:00:13,300 --> 00:00:18,750
+Review the ₹600 balance in the private customer page.
+
+4
+00:00:18,800 --> 00:00:22,250
+Choose “I already paid” to ask Sourabh to verify the payment.
+
+5
+00:00:22,300 --> 00:00:24,250
+Open the form for payment details.
+
+6
+00:00:24,300 --> 00:00:26,450
+Type the details of the cash payment after the training batch.
+
+7
+00:00:26,500 --> 00:00:31,950
+Review the complete cash-payment claim and ask the shopkeeper to check.
+
+8
+00:00:32,000 --> 00:00:36,450
+The ₹600 balance stays unchanged while the shopkeeper verifies the claim.
+
+9
+00:00:36,500 --> 00:00:41,950
+The payment claim is saved for Sourabh to review.
+
+10
+00:00:42,000 --> 00:00:46,450
+After Sourabh verifies and records the cash receipt, the balance becomes ₹0.
+
+11
+00:00:46,500 --> 00:00:53,450
+The ₹600 cash receipt remains available. The account is settled.

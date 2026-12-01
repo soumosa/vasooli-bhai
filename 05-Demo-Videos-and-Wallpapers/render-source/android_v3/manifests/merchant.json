@@ -1,0 +1,322 @@
+{
+  "person": "merchant",
+  "title": "Vasooli Bhai · Sourabh · Merchant · Android walkthrough",
+  "clock": "17:30",
+  "date": "Mon, 30 Nov",
+  "intro": {
+    "duration": 6.8
+  },
+  "sms_intro": false,
+  "comments": "Fictional concept simulation for Sourabh ke Swadisht Soumose. No live messages or payments. Original AOSP notification and touch audio; all money comes from verified simulated ledger transitions.",
+  "scenes": [
+    {
+      "image": "../../captures/m01_home.jpg",
+      "duration": 3.3,
+      "note": "Sourabh opens Paytm for Business. Existing services are visible and disabled for this concept.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m02_open.jpg",
+      "duration": 3.4,
+      "note": "Open Vasooli Bhai from the merchant’s existing Paytm home.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m03_off.jpg",
+      "duration": 3.3,
+      "note": "Three customer tabs total ₹2,700. Enable the assistant.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/m04_setup.jpg",
+      "duration": 6.0,
+      "note": "Choose review before sending, Hindi/Hinglish and permitted Paytm or SMS reminders.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m05_enabled.jpg",
+      "duration": 3.3,
+      "note": "The agent is enabled; Sourabh remains in control of every reminder.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m06_customers.jpg",
+      "duration": 4.0,
+      "note": "Y N owes ₹850, Vinayak K ₹1,250 and Jaipal ₹600. Vinayak needs SMS permission.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m07_permission_needed.jpg",
+      "duration": 2.7,
+      "note": "The missing permission holds Vinayak’s reminder.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m08_preferences.jpg",
+      "duration": 2.5,
+      "note": "Open contact preferences.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/m09_permission_empty.jpg",
+      "duration": 1.8,
+      "note": "Permission is recorded per channel.",
+      "transition": "fade",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m10_permission_recorded.jpg",
+      "duration": 4.4,
+      "note": "Record Vinayak’s explicit SMS choice with the in-shop permission note.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m11_prepare.jpg",
+      "duration": 3.0,
+      "note": "Prepare eligible reminders.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m12_yn_draft.jpg",
+      "duration": 5.5,
+      "note": "Review the exact Paytm message for Y N before sending.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m13_vinayak_draft.jpg",
+      "duration": 4.5,
+      "note": "Approve the discreet SMS update for Vinayak K.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m14_jaipal_draft.jpg",
+      "duration": 4.2,
+      "note": "Approve Jaipal’s SMS. The customer page carries balances and replies.",
+      "transition": "fade"
+    },
+    {
+      "kind": "notification",
+      "duration": 6.8,
+      "notification": {
+        "title": "Customer replies are ready",
+        "body": "Open Vasooli Bhai to review the next steps."
+      },
+      "note": "After the customers respond, Sourabh returns to the review queue."
+    },
+    {
+      "image": "../../captures/m15_replies.jpg",
+      "duration": 4.2,
+      "note": "Two proposals need approval; Jaipal’s payment claim needs verification.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m16_yn_proposal.jpg",
+      "duration": 4.2,
+      "note": "Review Y N’s proposed ₹450 now and ₹400 on 4 December.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m18_yn_approve.jpg",
+      "duration": 3.8,
+      "note": "Approve the split. A proposal alone is not a payment.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m19_yn_approved.jpg",
+      "duration": 3.2,
+      "note": "The approved request and future date are attached to Y N’s tab.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m20_vinayak_select.jpg",
+      "duration": 2.4,
+      "note": "Open Vinayak K’s salary-date proposal.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m21_vinayak_proposal.jpg",
+      "duration": 3.8,
+      "note": "Review ₹1,250 proposed for 7 December.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m23_vinayak_approve.jpg",
+      "duration": 3.8,
+      "note": "Approve the date; the ₹1,250 balance remains due.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m24_vinayak_approved.jpg",
+      "duration": 3.1,
+      "note": "The promise is now recorded.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m25_jaipal_select.jpg",
+      "duration": 2.4,
+      "note": "Open Jaipal’s payment verification case.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m26_jaipal_verify.jpg",
+      "duration": 4.0,
+      "note": "A cash-payment claim leaves ₹600 outstanding until Sourabh verifies it.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m28_record_cash.jpg",
+      "duration": 3.0,
+      "note": "Record cash only after checking the counter register.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/m29_cash_empty.jpg",
+      "duration": 1.8,
+      "note": "A cash receipt is separate from digital confirmation.",
+      "transition": "fade",
+      "tap": null,
+      "keyboard": "text"
+    },
+    {
+      "image": "../../captures/m30_cash_verified.jpg",
+      "duration": 2.2,
+      "note": "Type the verification note from the counter register.",
+      "transition": "fade",
+      "tap": null,
+      "keyboard": "text",
+      "name": "m30_cash_typing"
+    },
+    {
+      "image": "../../captures/m30_cash_verified.jpg",
+      "duration": 5.0,
+      "note": "Confirm the verified ₹600 cash receipt.",
+      "transition": "fade",
+      "name": "m30_cash_review"
+    },
+    {
+      "image": "../../captures/m31_jaipal_settled.jpg",
+      "duration": 3.4,
+      "note": "Jaipal’s verified cash settles the account.",
+      "transition": "fade",
+      "tap": null
+    },
+    {
+      "kind": "notification",
+      "duration": 6.8,
+      "notification": {
+        "title": "Review your next follow-up",
+        "body": "Open Vasooli Bhai to review the agreed follow-up."
+      },
+      "clock": "18:00",
+      "date": "Fri, 4 Dec",
+      "note": "4 December, 6 PM: Y N’s remaining payment is due."
+    },
+    {
+      "image": "../../captures/m32_followup_top.jpg",
+      "duration": 4.0,
+      "note": "₹1,050 is collected so far: ₹600 cash and Y N’s successful ₹450 retry. ₹1,650 remains due.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m33_followup_prepare.jpg",
+      "duration": 2.8,
+      "note": "Prepare the one due follow-up. Vinayak’s 7 December promise is still upcoming.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m34_followup_draft.jpg",
+      "duration": 4.6,
+      "note": "Approve the follow-up for Y N’s remaining ₹400.",
+      "transition": "cut"
+    },
+    {
+      "image": "../../captures/m35_final_overview.jpg",
+      "duration": 5.4,
+      "note": "After Y N’s confirmed payment, total received is ₹1,450 and outstanding is ₹1,250.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m36_finance_open.jpg",
+      "duration": 2.5,
+      "note": "Open the financial breakdown.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/m37_finance.jpg",
+      "duration": 7.0,
+      "note": "₹2,700 purchases − ₹850 digital − ₹600 cash − ₹0 credits = ₹1,250 outstanding.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m36_finance_open.jpg",
+      "duration": 1.8,
+      "note": "Close the breakdown and open the customer list.",
+      "transition": "navigate",
+      "tap": {
+        "x": 163.375,
+        "y": 799.5
+      },
+      "name": "m37_close_finances"
+    },
+    {
+      "image": "../../captures/m38_final_customers.jpg",
+      "duration": 5.0,
+      "note": "Y N and Jaipal are settled. Vinayak K’s ₹1,250 promise remains open.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m39_activity.jpg",
+      "duration": 4.8,
+      "note": "The activity log names the customer, actor, action and time.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m40_activity_followup.jpg",
+      "duration": 3.2,
+      "note": "Review the permitted follow-up and its approval trail.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m41_activity_payments.jpg",
+      "duration": 4.7,
+      "note": "The failed attempt and successful retry remain visible in the log.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m42_activity_cash.jpg",
+      "duration": 4.5,
+      "note": "Cash verification and both approvals remain tied to the correct people.",
+      "transition": "navigate"
+    },
+    {
+      "image": "../../captures/m43_bhai.jpg",
+      "duration": 2.5,
+      "note": "Bhai keeps the merchant’s replies, decisions and confirmed payments together.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/m44_summary_request.jpg",
+      "duration": 2.5,
+      "note": "Ask Bhai for the collection summary.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/m45_summary.jpg",
+      "duration": 7.0,
+      "note": "₹1,250 remains in one open tab. ₹1,450 is collected: ₹850 digital plus ₹600 cash.",
+      "transition": "none",
+      "tap": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+Vasooli Bhai Android v3 mobile-engine verification
+
+Source tests: /workspace/scratch/5b3fa551e768/vasooli-bhai/mobile-engine.test.js
+Target engine: /workspace/scratch/5b3fa551e768/phone-videos/android_v3/studio/dist/mobile-engine.js
+Target SHA-256: 394a9118a7a5a17b622552054e2b518d5a31b11cefb2136ef5f19e590838f8ed
+
+In-memory test adaptations only:
+- Redirect required module to the v3 studio engine.
+- Map customer IDs sharma/asha/imran to yn/vinayak/jaipal.
+- Map name-sensitive privacy assertions to Y N and Jaipal.
+- Match customer page wording in the Hinglish SMS copy.
+No finance, permission, suppression, callback, or scheduling assertion was removed.
+
+Exit code: 0
+
+✔ initial mobile finances separate purchases, payments, and permissions (24.640772ms)
+✔ review-first reminder requires approval and respects permissions at send time (2.534221ms)
+✔ scheduled outreach enforces quiet hours, cross-channel cooldown, and no automatic fallback (9.404553ms)
+✔ STOP suppresses all channels until fresh permission and wrong number cannot be overridden (4.893281ms)
+✔ dispute and payment claim capture exact replies, hold follow-ups, and do not credit money (5.471417ms)
+✔ split plan has explicit approval, confirmed payments, scheduled remainder, and settlement (5.869055ms)
+✔ missed promise produces internal review even inside reminder cooldown (2.318044ms)
+✔ failed payments never credit and retry IDs reject stale callbacks (2.125753ms)
+✔ cash, credits, and new purchases are separate and invalidate stale amounts (2.262419ms)
+✔ processing payments prevent conflicting cash and purchase edits; failed actions are atomic (1.524033ms)
+✔ partial verification keeps the unpaid rest scheduled and removes obsolete proposal reviews (1.348182ms)
+✔ Paytm availability and SMS permissions remain independent; no debt details in notification preview (1.681539ms)
+✔ merchant chat provides read-only answers and requests explicit action confirmation (1.776387ms)
+✔ human replies preserve finances and suppression; declining a proposal does not contact the customer (2.523139ms)
+✔ history restore reproduces finances, replies, and states without trusting saved balances (4.048424ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 83.278451

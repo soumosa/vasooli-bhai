@@ -1,0 +1,183 @@
+{
+  "person": "yn",
+  "title": "Vasooli Bhai · Y N · Android walkthrough",
+  "clock": "17:30",
+  "date": "Mon, 30 Nov",
+  "intro": {
+    "duration": 6.8
+  },
+  "sms_intro": false,
+  "comments": "Fictional concept simulation for Sourabh ke Swadisht Soumose. No live messages or payments. Original AOSP notification and touch audio; all money comes from verified simulated ledger transitions.",
+  "scenes": [
+    {
+      "image": "../../captures/y01_balance.jpg",
+      "duration": 5.0,
+      "note": "Y N opens the private Paytm conversation and reviews ₹850 due.",
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y02_choices.jpg",
+      "duration": 3.0,
+      "note": "Choose a split payment that fits irregular income.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/y03_split_empty.jpg",
+      "duration": 2.2,
+      "note": "The split form keeps amounts and the proposed date explicit.",
+      "transition": "fade",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y04_split_filled.jpg",
+      "duration": 7.0,
+      "note": "Propose ₹450 now and ₹400 on 4 December at 6 PM, with the complete Hinglish explanation.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/y05_pending_top.jpg",
+      "duration": 3.5,
+      "note": "The proposal is waiting for approval. ₹850 remains outstanding.",
+      "transition": "scroll",
+      "tap": null,
+      "scroll_delta": 593,
+      "transition_duration": 0.7
+    },
+    {
+      "image": "../../captures/y06_pending_reply.jpg",
+      "duration": 4.0,
+      "note": "The original reply is recorded; only Sourabh can approve the new plan.",
+      "transition": "cut",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y07_approved_top.jpg",
+      "duration": 3.5,
+      "note": "After Sourabh approves, the agreed plan appears. The balance has not yet changed.",
+      "transition": "scroll",
+      "tap": null,
+      "scroll_delta": 618,
+      "transition_duration": 0.7
+    },
+    {
+      "image": "../../captures/y08_payment_request.jpg",
+      "duration": 5.0,
+      "note": "The approved plan requests ₹450 now and keeps ₹400 due on 4 December.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/y09_confirm_450.jpg",
+      "duration": 4.0,
+      "note": "Review the shop, ₹450 amount and ₹400 balance after confirmation.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/y10_processing_top.jpg",
+      "duration": 3.0,
+      "note": "A payment attempt is processing. ₹850 remains due until confirmation.",
+      "transition": "cut",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y11_processing_request.jpg",
+      "duration": 3.5,
+      "note": "Wait for the payment result; starting an attempt does not credit the ledger.",
+      "transition": "fade",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y12_failed_top.jpg",
+      "duration": 3.0,
+      "note": "The first attempt failed. The balance stays ₹850.",
+      "transition": "cut",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y13_failed_retry.jpg",
+      "duration": 5.5,
+      "note": "Payment was not confirmed. Retry with a fresh attempt.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/y14_retry_confirm.jpg",
+      "duration": 3.5,
+      "note": "Confirm the new ₹450 attempt.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/y15_retry_processing.jpg",
+      "duration": 2.5,
+      "note": "The new attempt waits for confirmation.",
+      "transition": "fade",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y16_partial_balance.jpg",
+      "duration": 5.0,
+      "note": "The successful retry credits ₹450 and leaves ₹400 outstanding.",
+      "transition": "cut",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y17_partial_receipt.jpg",
+      "duration": 4.5,
+      "note": "A confirmed ₹450 digital receipt is recorded.",
+      "transition": "fade",
+      "tap": null
+    },
+    {
+      "kind": "notification",
+      "duration": 6.8,
+      "notification": {
+        "title": "Sourabh ke Swadisht Soumose",
+        "body": "You have an account update. Tap to view and respond."
+      },
+      "clock": "18:00",
+      "date": "Fri, 4 Dec",
+      "note": "4 December, 6 PM: the scheduled follow-up arrives on Y N’s Android home screen."
+    },
+    {
+      "image": "../../captures/y18_followup_balance.jpg",
+      "duration": 4.0,
+      "note": "The private account still shows the remaining ₹400.",
+      "transition": "cut",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y19_followup_request.jpg",
+      "duration": 4.0,
+      "note": "The agreed date has arrived. Pay the remaining ₹400.",
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/y20_confirm_400.jpg",
+      "duration": 4.0,
+      "note": "Confirm ₹400 to complete the account.",
+      "transition": "fade"
+    },
+    {
+      "image": "../../captures/y21_final_processing.jpg",
+      "duration": 2.5,
+      "note": "The last payment waits for a successful result.",
+      "transition": "fade",
+      "tap": null
+    },
+    {
+      "image": "../../captures/y22_settled.jpg",
+      "duration": 5.0,
+      "note": "The confirmed payment settles Y N’s balance to ₹0.",
+      "transition": "scroll",
+      "tap": null,
+      "scroll_delta": 639,
+      "transition_duration": 0.7
+    },
+    {
+      "image": "../../captures/y23_receipts.jpg",
+      "duration": 6.0,
+      "note": "Two confirmed receipts—₹450 and ₹400—explain the settled ₹850 account.",
+      "transition": "none",
+      "tap": null
+    }
+  ]
+}

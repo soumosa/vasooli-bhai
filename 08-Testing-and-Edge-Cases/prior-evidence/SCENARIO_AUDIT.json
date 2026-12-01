@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "purpose": "Internal continuity and scenario audit for four Android phone-screen concept videos. Not a claim of production integration or exhaustive scenario coverage.",
+  "branding": {
+    "shop_name_exact": "Sourabh ke Swadisht Soumose",
+    "merchant_name_exact": "Sourabh",
+    "assistant_name_exact": "Vasooli Bhai",
+    "customer_names_exact": [
+      "Y N",
+      "Vinayak K",
+      "Jaipal"
+    ],
+    "forbidden_stale_display_strings": [
+      "Gupta General Store",
+      "Rajesh",
+      "Sharma ji",
+      "Asha tai",
+      "Imran bhai"
+    ],
+    "id_mapping_for_existing_engine": {
+      "sharma": "Y N",
+      "asha": "Vinayak K",
+      "imran": "Jaipal"
+    },
+    "continuity_checks": [
+      "Keep Soumose spelled exactly as requested; do not silently change it to Samose or Samosa.",
+      "Replace names in notification banners, app headers, chat text, receipts, activity logs, search labels, captions, posters, export filenames and closing cards.",
+      "Internal engine IDs may remain sharma/asha/imran, but must never leak into screen copy.",
+      "Keep the app palette and Paytm marks; Android home and SMS use Android UI conventions.",
+      "All amounts and identities are fictional demo data."
+    ]
+  },
+  "time": {
+    "timezone": "Asia/Kolkata",
+    "initial": "2026-11-30T17:30:00+05:30",
+    "initial_date_display": "Mon, 30 Nov 2026",
+    "yn_followup": "2026-12-04T18:00:00+05:30",
+    "yn_followup_display": "Fri, 4 Dec · 6:00 PM",
+    "vinayak_promise": "2026-12-07T18:00:00+05:30",
+    "vinayak_promise_display": "Mon, 7 Dec · 6:00 PM",
+    "final_dashboard_as_of": "2026-12-04T18:02:00+05:30",
+    "implementation_caution": "Production mobile-engine.js seeds 30 Nov 10:00 IST and set_clock accepts an integer hour only. A 17:30 video requires a consistent video-only fixture/timestamp mapping for EVERY event, receipt, status bar, chat and activity entry. Do not change only the Android clock while retaining 10:00 ledger times.",
+    "contact_hours": "09:00 <= local time < 20:00",
+    "reminder_minimum_spacing_hours": 72,
+    "spacing_check": "30 Nov 17:34 to 4 Dec 18:00 exceeds 96 hours, so the second Y N reminder respects the 72-hour spacing.",
+    "ambiguity_rule": "Use exact dates and the agreed 6:00 PM time. Do not use ambiguous kal/next Friday in the final accepted plan."
+  },
+  "roles": {
+    "merchant": {
+      "name": "Sourabh",
+      "perspective": "Paytm for Business",
+      "opening_agent_enabled": false,
+      "personality": "Warm, busy shop owner who keeps clear records and speaks respectfully.",
+      "notification": {
+        "app": "Paytm for Business",
+        "title": "Vasooli Bhai se milen",
+        "body": "Apne khate aur follow-ups ek jagah sambhalein. Paytm kholein.",
+        "meaning": "Product introduction/setup invitation; it must not imply the disabled agent has already contacted customers."
+      }
+    },
+    "yn": {
+      "name": "Y N",
+      "engine_id": "sharma",
+      "channel": "paytm",
+      "opening_balance_paise": 85000,
+      "consent_at_opening": true,
+      "persona": "A local customer with occasional earnings. Show the timing constraint through his own words; do not label him unreliable or rank him as risky.",
+      "notification": {
+        "app": "Paytm",
+        "title": "Sourabh ke Swadisht Soumose",
+        "body": "Khate ka update dekhne aur jawab dene ke liye tap karein."
+      }
+    },
+    "vinayak": {
+      "name": "Vinayak K",
+      "engine_id": "asha",
+      "channel": "sms",
+      "opening_balance_paise": 125000,
+      "consent_at_opening": false,
+      "persona": "A call-center worker who asks for a clear date around his stated salary timing. Occupation is context, not an inference about willingness or credit risk.",
+      "notification": {
+        "app": "Messages",
+        "title": "Sourabh ke Swadisht Soumose",
+        "body": "Aapke shop account ka update hai. Message kholkar dekhein."
+      }
+    },
+    "jaipal": {
+      "name": "Jaipal",
+      "engine_id": "imran",
+      "channel": "sms",
+      "opening_balance_paise": 60000,
+      "consent_at_opening": true,
+      "persona": "A gym trainer with a busy class schedule who reports a cash payment. He is asking for correction, not avoiding payment.",
+      "notification": {
+        "app": "Messages",
+        "title": "Sourabh ke Swadisht Soumose",
+        "body": "Aapke shop account ka update hai. Message kholkar dekhein."
+      }
+    }
+  },
+  "channel_rules": {
+    "notification_preview": "No customer name, balance, debt label, occupation, or payment allegation in Android home-screen previews.",
+    "sms_path": "Android home -> Messages notification -> SMS conversation -> Open balance & respond -> customer response page. Customer replies occur on the response page, not by replying to the one-way SMS sender.",
+    "paytm_path": "Android home -> Paytm notification -> selected customer inbox/account.",
+    "sms_text_exact": "Sourabh ke Swadisht Soumose se aapke account ka update hai. Details, jawab ya reminders band karne ke liye customer page kholein. Is SMS par reply na karein.",
+    "permission_evidence_exact": "Vinayak K ne 30 Nov 2026 ko shop par SMS reminders ki permission di. Fictional demo record.",
+    "permission_sequence": "First show Vinayak held for missing SMS permission in the merchant review. Record the fictional permission, then prepare/approve his SMS. No customer notification is shown before permission is recorded.",
+    "device_sound": "Use AOSP default Pixie Dust at notification arrival, and the AOSP touch tick on actual taps. No notification tone on every chat bubble or on bookkeeping-only events."
+  },
+  "copy": {
+    "merchant": {
+      "welcome": "Namaste Sourabh! Khata, customer replies aur follow-ups yahin sambhal sakte hain.",
+      "review_mode": "Pehle main reminder ka draft banaunga. Aap approve karenge, tabhi bheja jayega.",
+      "permission_hold": "Vinayak K ke SMS reminders ki permission abhi record nahi hai. Reminder roka gaya hai.",
+      "plan_yn_approved": "Y N ka plan approve: ₹450 abhi; ₹400, 4 Dec ko shaam 6 baje tak.",
+      "plan_vinayak_approved": "Vinayak K ka plan approve: ₹1,250, 7 Dec ko shaam 6 baje tak.",
+      "cash_note": "Jaipal ki ₹600 cash receipt se entry verify ki. Payment 30 Nov ko mila tha; ab khate mein record kiya.",
+      "cash_label": "Sourabh ne cash receipt verify karke record kiya",
+      "final_summary": "₹1,450 receive hue. ₹1,250 baaki hain — Vinayak K ka 7 Dec ka plan approved hai.",
+      "final_status": "2 khate settled · 1 payment promise upcoming"
+    },
+    "yn": {
+      "private_reminder": "Namaste Y N, main Sourabh ke Swadisht Soumose ka digital assistant Vasooli Bhai hoon. Aapke khate mein ₹850 baaki hain. Payment karna hai, date suggest karni hai, ya hisaab par sawaal hai?",
+      "customer_proposal": "Is hafte kaam thoda kam mila, Sourabh bhai. ₹450 abhi aur baaki ₹400, 4 Dec ko shaam 6 baje tak de sakta hoon.",
+      "proposal_status": "₹450 abhi + ₹400 on 4 Dec, 6:00 PM · Sourabh ki approval ka intezaar",
+      "approved_status": "Plan approved · ₹450 abhi; ₹400 on 4 Dec, 6:00 PM",
+      "payment_processing": "₹450 payment ka result aa raha hai…",
+      "payment_failed_title": "Payment complete nahi hua",
+      "payment_failed_body": "Is attempt se khata update nahi hua. Abhi ₹850 baaki hain.",
+      "retry_button": "Phir try karein",
+      "payment_pending_guard": "Agar bank mein debit dikh raha ho, dobara pay karne se pehle status check karein.",
+      "first_receipt": "₹450 received · ₹400 baaki",
+      "first_receipt_detail": "Agla payment: 4 Dec, shaam 6 baje tak",
+      "followup_private_message": "Namaste Y N. Aapke approved plan ke mutabik ₹400 aaj, 4 Dec ko shaam 6 baje tak dene the. Payment karein ya koi dikkat ho toh batayein.",
+      "final_receipt": "₹400 received · Khata settled",
+      "final_detail": "Total received ₹850 · Outstanding ₹0"
+    },
+    "vinayak": {
+      "private_reminder": "Namaste Vinayak K. Sourabh ke Swadisht Soumose ke khate mein ₹1,250 baaki hain. Payment, doosri date, ya hisaab par sawaal — yahin batayein.",
+      "customer_proposal": "Abhi shift mein hoon, Sourabh bhai. Salary 7 Dec ko aayegi. ₹1,250 us din shaam 6 baje tak de dunga.",
+      "proposal_status": "7 Dec, 6:00 PM ka request Sourabh ki approval ke liye bheja gaya",
+      "approved_status": "Plan approved · ₹1,250 on 7 Dec, 6:00 PM",
+      "closing_detail": "Promise record ho gaya. Outstanding ₹1,250 hai; payment abhi receive nahi hua."
+    },
+    "jaipal": {
+      "private_reminder": "Namaste Jaipal. Sourabh ke Swadisht Soumose ke khate mein ₹600 baaki dikh rahe hain. Agar payment kar diya hai ya entry par sawaal hai, yahin batayein.",
+      "customer_claim": "Batch ke baad aaj ₹600 cash diye the, Sourabh bhai. Entry ek baar check kar do.",
+      "review_status": "Payment verify ho raha hai · Reminders filhaal paused",
+      "review_detail": "Sourabh receipt check karenge. Verification tak ₹600 outstanding dikhte rahenge.",
+      "verified_receipt": "₹600 cash received · Sourabh ne verify karke record kiya",
+      "closing_detail": "Khata settled · Outstanding ₹0"
+    }
+  },
+  "copy_execution_notes": [
+    "Exact replies may be supplied as the text field of customer_reply while using the corresponding supported intent and validated structured amounts/date.",
+    "Current approve_proposal produces state/activity changes, not a transmitted chat message. Display approval as a status card; do not fabricate an outgoing customer bubble unless the video-only design explicitly adds and labels that proposed acknowledgement feature.",
+    "Current failed payment means no ledger credit. Do not claim bank mein paise nahi kate without actual provider evidence.",
+    "Do not label the cash receipt provider-verified or UPI success. It is merchant-recorded cash after verification.",
+    "The role backgrounds are fictional narrative context. Do not add risk scores, punishments, or different contact rights based on occupation/earnings.",
+    "All four videos must use the same selected language/copy. Existing asha seed uses Marathi; override video text/language consistently rather than mixing old Asha Marathi copy with Vinayak identity.",
+    "mobile-ui.js labels free-text as merchant review and uses sample buttons for structured interpretation. The script must not erase that capability distinction when described to the user."
+  ],
+  "master_timeline": [
+    {
+      "at": "2026-11-30T17:30:00+05:30",
+      "event": "merchant_android_home_then_setup_notification",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:31:00+05:30",
+      "event": "merchant_opens_paytm_enables_review_first_and_channels",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:32:00+05:30",
+      "event": "vinayak_permission_hold_then_explicit_permission_recorded",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:33:00+05:30",
+      "event": "three_reminders_prepared_and_approved",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:34:00+05:30",
+      "event": "customer_notifications_delivered",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:35:00+05:30",
+      "event": "yn_proposes_450_now_400_dec4_1800",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:36:00+05:30",
+      "event": "vinayak_proposes_1250_dec7_1800",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:37:00+05:30",
+      "event": "jaipal_claims_600_already_paid_cash_and_reminders_pause",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:38:00+05:30",
+      "event": "merchant_approves_yn_plan",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:39:00+05:30",
+      "event": "merchant_approves_vinayak_plan",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:40:00+05:30",
+      "event": "merchant_verifies_and_records_jaipal_600_cash",
+      "financial_effect": {
+        "cash_delta_paise": 60000
+      }
+    },
+    {
+      "at": "2026-11-30T17:41:00+05:30",
+      "event": "yn_starts_450_payment_attempt_A",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:41:05+05:30",
+      "event": "yn_attempt_A_failed",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:41:20+05:30",
+      "event": "yn_retries_with_new_request_B",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-11-30T17:41:25+05:30",
+      "event": "yn_request_B_confirmed_450",
+      "financial_effect": {
+        "digital_delta_paise": 45000
+      }
+    },
+    {
+      "at": "2026-12-04T18:00:00+05:30",
+      "event": "approved_yn_due_reminder_for_400",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-12-04T18:01:00+05:30",
+      "event": "yn_starts_400_payment_request_C",
+      "financial_effect": "none"
+    },
+    {
+      "at": "2026-12-04T18:01:10+05:30",
+      "event": "yn_request_C_confirmed_400",
+      "financial_effect": {
+        "digital_delta_paise": 40000
+      }
+    },
+    {
+      "at": "2026-12-04T18:02:00+05:30",
+      "event": "merchant_final_dashboard",
+      "financial_effect": "none"
+    }
+  ],
+  "financial_invariants": {
+    "currency": "INR",
+    "storage_unit": "integer paise",
+    "identity": "outstanding = purchases - confirmed digital receipts - recorded cash - credit adjustments",
+    "opening": {
+      "purchases_paise": 270000,
+      "digital_paise": 0,
+      "cash_paise": 0,
+      "credits_paise": 0,
+      "outstanding_paise": 270000
+    },
+    "after_jaipal_verified_cash": {
+      "digital_paise": 0,
+      "cash_paise": 60000,
+      "collected_paise": 60000,
+      "outstanding_paise": 210000,
+      "jaipal_outstanding_paise": 0
+    },
+    "after_yn_failed_450_attempt": {
+      "digital_paise": 0,
+      "cash_paise": 60000,
+      "collected_paise": 60000,
+      "outstanding_paise": 210000,
+      "yn_outstanding_paise": 85000
+    },
+    "after_yn_retry_success": {
+      "digital_paise": 45000,
+      "cash_paise": 60000,
+      "collected_paise": 105000,
+      "outstanding_paise": 165000,
+      "yn_outstanding_paise": 40000
+    },
+    "final_4_dec": {
+      "purchases_paise": 270000,
+      "digital_paise": 85000,
+      "cash_paise": 60000,
+      "collected_paise": 145000,
+      "credits_paise": 0,
+      "outstanding_paise": 125000,
+      "yn_outstanding_paise": 0,
+      "vinayak_outstanding_paise": 125000,
+      "jaipal_outstanding_paise": 0,
+      "open_customers": 1,
+      "settled_customers": 2,
+      "future_promises_paise": 125000
+    },
+    "never_count_as_collections": [
+      "message sent/delivered/opened",
+      "customer payment claim",
+      "approved promise",
+      "started payment",
+      "failed payment",
+      "credit adjustment",
+      "duplicate payment callback"
+    ],
+    "failed_and_retry_ids": "Attempt A fails; retry creates request B. Only B successful callback credits ₹450. The final ₹400 uses request C.",
+    "duplicate_callback_check": "Repeating success for the exact paid request ID and amount must leave collected, payment count and provider history unchanged.",
+    "late_provider_caution": "The demo rejects stale callbacks. A production service must reconcile a late genuine success for an old attempt rather than silently discarding real money."
+  },
+  "video_plans": {
+    "merchant": {
+      "focus": "Set up, permission hold, review-before-send, approve two plans, verify cash, final financial log.",
+      "beats": [
+        "Android home; Paytm setup notification; tap to open.",
+        "Paytm home; enter Vasooli Bhai; select Review first and enable.",
+        "Show Vinayak permission missing, record explicit permission, then approve all eligible reminder drafts.",
+        "Review Y N split and Vinayak date proposals; approve both.",
+        "Show Jaipal claim leaves ₹600 outstanding; record verified cash receipt.",
+        "After Y N completes both payments, show final totals and activity with ₹1,250 still promised by Vinayak."
+      ],
+      "closing_caption": "₹1,450 received · ₹1,250 still outstanding"
+    },
+    "yn": {
+      "focus": "Personal cash-flow request, explicit split approval, failed-payment recovery, scheduled remainder, settlement.",
+      "beats": [
+        "Android home; Paytm notification; open private ₹850 account.",
+        "Submit exact Hinglish proposal for ₹450 now and ₹400 on 4 Dec at 6 PM.",
+        "Approval status appears; original ₹850 remains outstanding.",
+        "Pay ₹450; hold explicit failure screen for at least 4 seconds; balance remains ₹850.",
+        "Tap retry; new attempt succeeds; show ₹450 receipt and ₹400 remaining.",
+        "Visible date jump to Fri 4 Dec; notification arrives at 6 PM; open ₹400 reminder.",
+        "Pay ₹400; show final ₹0 balance and both successful receipts."
+      ],
+      "failure_insertion_budget_seconds": 10,
+      "failure_caption": "Payment failed. Balance unchanged.",
+      "retry_caption": "Retry confirmed: ₹450 received.",
+      "closing_caption": "₹850 received · Khata settled"
+    },
+    "vinayak": {
+      "focus": "Salary-date proposal and approval, with the promised amount still outstanding.",
+      "beats": [
+        "Android home; Messages notification; open SMS and its response page.",
+        "Show ₹1,250 and submit exact shift/salary-date reply.",
+        "Show the proposal waiting for Sourabh approval.",
+        "Show approved 7 Dec, 6 PM plan.",
+        "Close on ₹1,250 outstanding and upcoming follow-up date."
+      ],
+      "closing_caption": "7 Dec ka plan approved · ₹1,250 outstanding"
+    },
+    "jaipal": {
+      "focus": "Payment claim, temporary contact hold, merchant verification and accurate cash receipt.",
+      "beats": [
+        "Android home; Messages notification; SMS response page.",
+        "Show ₹600 and submit exact gym-batch/cash claim.",
+        "Show reminders paused and ₹600 still outstanding during verification.",
+        "After Sourabh records verified cash, show merchant-recorded cash receipt.",
+        "Close on ₹0 outstanding with audit entry."
+      ],
+      "closing_caption": "₹600 cash verified · Khata settled"
+    }
+  },
+  "coverage_matrix": [
+    {
+      "scenario": "Normal Paytm reminder, open and reply",
+      "priority": "P0",
+      "placement": "Y N main video",
+      "expected": "Discreet preview; private account details only after opening.",
+      "engine_evidence": "Paytm availability and SMS permissions remain independent; no debt details in notification preview"
+    },
+    {
+      "scenario": "Missing SMS permission",
+      "priority": "P0",
+      "placement": "Merchant main video before Vinayak receives anything",
+      "expected": "Hold reminder until explicit permission evidence is recorded.",
+      "engine_evidence": "review-first reminder requires approval and respects permissions at send time"
+    },
+    {
+      "scenario": "Split request and approval",
+      "priority": "P0",
+      "placement": "Y N and merchant main videos",
+      "expected": "₹450 + ₹400 exactly equals ₹850; proposal and approval do not credit money.",
+      "engine_evidence": "split plan has explicit approval, confirmed payments, scheduled remainder, and settlement"
+    },
+    {
+      "scenario": "Payment failure and retry",
+      "priority": "P0",
+      "placement": "Add 10 seconds to Y N main video",
+      "expected": "Confirmed failure leaves ₹850 unchanged; retry gets a new request ID; only successful ₹450 credits.",
+      "engine_evidence": "failed payments never credit and retry IDs reject stale callbacks"
+    },
+    {
+      "scenario": "Already-paid claim and cash verification",
+      "priority": "P0",
+      "placement": "Jaipal and merchant main videos",
+      "expected": "Pause reminders; keep ₹600 until verified cash entry; label merchant-recorded cash.",
+      "engine_evidence": "dispute and payment claim capture exact replies, hold follow-ups, and do not credit money"
+    },
+    {
+      "scenario": "Promise date approved",
+      "priority": "P0",
+      "placement": "Vinayak and merchant main videos",
+      "expected": "Date and 6 PM time are explicit; ₹1,250 remains receivable, not collected.",
+      "engine_evidence": "approve_proposal implementation and split-plan test"
+    },
+    {
+      "scenario": "Wrong person/number",
+      "priority": "P0",
+      "placement": "Separate QA branch, not inserted into a main named customer story",
+      "expected": "Quarantine contact, stop both channels, no balance disclosure, no manual-send override.",
+      "engine_evidence": "STOP suppresses all channels until fresh permission and wrong number cannot be overridden"
+    },
+    {
+      "scenario": "Opt-out",
+      "priority": "P0",
+      "placement": "Separate QA branch; stop control remains visible on private customer page",
+      "expected": "Stop collection contacts across channels; no fallback or merchant override; balance unchanged.",
+      "engine_evidence": "STOP suppresses all channels until fresh permission and wrong number cannot be overridden"
+    },
+    {
+      "scenario": "Disputed amount",
+      "priority": "P0",
+      "placement": "Separate QA branch",
+      "expected": "Pause outreach and send to Sourabh review; no invented correction or payment.",
+      "engine_evidence": "dispute and payment claim capture exact replies, hold follow-ups, and do not credit money"
+    },
+    {
+      "scenario": "Missed promise",
+      "priority": "P1",
+      "placement": "Separate continuation of Vinayak branch after 7 Dec; do not mix into main 4 Dec ending",
+      "expected": "First due reminder must be sent/approved; if still unpaid the next day, internal review without repeated messaging inside cooldown.",
+      "engine_evidence": "missed promise produces internal review even inside reminder cooldown"
+    },
+    {
+      "scenario": "App offline / action interrupted",
+      "priority": "P0 production gap",
+      "placement": "QA/design coverage only; no unsupported demo claims",
+      "expected": "No local success claim for an unconfirmed server action. A production implementation needs durable pending actions, sync and reconciliation.",
+      "engine_evidence": "No transport/network/offline queue in current static engine; not implemented"
+    },
+    {
+      "scenario": "Duplicate provider callback",
+      "priority": "P0",
+      "placement": "Automated QA; no need to add technical provider UI to customer film",
+      "expected": "Exact repeated success applies once; totals and receipt count remain unchanged.",
+      "engine_evidence": "failed payments never credit and retry IDs reject stale callbacks"
+    },
+    {
+      "scenario": "Late genuine success after retry",
+      "priority": "P0 production gap",
+      "placement": "Production reconciliation design",
+      "expected": "Reconcile late real money; avoid silently losing it or creating a double credit.",
+      "engine_evidence": "Demo rejects old request ID; complete production reconciliation not present"
+    },
+    {
+      "scenario": "Quiet hours / cooldown",
+      "priority": "P0",
+      "placement": "QA; timeline audit confirms no violation in main stories",
+      "expected": "No send before 9 AM or from 8 PM; routine reminders respect 72 hours across channels.",
+      "engine_evidence": "scheduled outreach enforces quiet hours, cross-channel cooldown, and no automatic fallback"
+    },
+    {
+      "scenario": "Failed notification/SMS delivery",
+      "priority": "P1",
+      "placement": "Separate QA branch",
+      "expected": "Show failed status and merchant review; no automatic alternate-channel contact.",
+      "engine_evidence": "scheduled outreach enforces quiet hours, cross-channel cooldown, and no automatic fallback"
+    },
+    {
+      "scenario": "Balance changes while draft exists",
+      "priority": "P0",
+      "placement": "QA",
+      "expected": "Invalidate stale request/draft, regenerate using current balance; no stale collection amount.",
+      "engine_evidence": "cash, credits, and new purchases are separate and invalidate stale amounts"
+    },
+    {
+      "scenario": "Conflicting edits during processing payment",
+      "priority": "P0",
+      "placement": "QA",
+      "expected": "Block cash/credit/new purchase edits while provider result is pending.",
+      "engine_evidence": "processing payments prevent conflicting cash and purchase edits; failed actions are atomic"
+    },
+    {
+      "scenario": "Human takeover / unclear response",
+      "priority": "P1",
+      "placement": "QA; keep Help/contact option visible",
+      "expected": "Record original message, stop competing automation, require explicit authorised next action.",
+      "engine_evidence": "human replies preserve finances and suppression; declining a proposal does not contact the customer"
+    },
+    {
+      "scenario": "Global pause and already confirmed payment",
+      "priority": "P0",
+      "placement": "QA",
+      "expected": "Stop new outreach but still apply valid matching payment confirmation.",
+      "engine_evidence": "failed payments never credit and retry IDs reject stale callbacks"
+    }
+  ],
+  "audit_findings": [
+    {
+      "severity": "P0",
+      "finding": "Names and shop are hard-coded in existing seed and message templates.",
+      "resolution": "Video-only adaptation must replace every visible original identity, including dynamic activity and receipt strings, not only title cards."
+    },
+    {
+      "severity": "P0",
+      "finding": "Current engine does not support 17:30 or per-minute clock increments through its public actions.",
+      "resolution": "Keep video-only event chronology consistent with the chosen 17:30 start; never show mismatching status and ledger times."
+    },
+    {
+      "severity": "P0",
+      "finding": "Selected final date is 4 Dec, before Vinayak's 7 Dec promise.",
+      "resolution": "Merchant closing card must show ₹1,250 outstanding/upcoming, not all accounts settled or overdue."
+    },
+    {
+      "severity": "P0",
+      "finding": "A failed ₹450 attempt must not reduce Y N's ₹850 balance.",
+      "resolution": "Show failure -> retry -> confirmed receipt -> ₹400 remaining in that order."
+    },
+    {
+      "severity": "P0",
+      "finding": "Raw SMS replies are not ingested by the existing one-way branded route.",
+      "resolution": "Film Messages -> response link -> private reply page. Do not draw an incoming SMS reply bubble as if Bhai received it."
+    },
+    {
+      "severity": "P1",
+      "finding": "Current phone demo is fixture/rule based, with simulated providers and no native Android or Paytm integration.",
+      "resolution": "Use a concise persistent Concept demo label; describe these as produced phone-screen concept walkthroughs, not actual live Paytm captures."
+    },
+    {
+      "severity": "P1",
+      "finding": "A small set of four narrative videos cannot demonstrate every independent exception without contradictions.",
+      "resolution": "Make four coherent stories, add the meaningful Y N payment failure/retry, and keep the remaining branches in an explicit coverage matrix. Do not claim exhaustive production coverage."
+    },
+    {
+      "severity": "P0",
+      "finding": "The existing free-text customer composer maps most text to merchant review; it does not parse split/date/payment claims from arbitrary Hinglish. Only structured sample controls carry those intents.",
+      "resolution": "For fidelity to current prototype, use the structured action and amount/date form, then show the exact scenario reply. If the film depicts direct free-text AI extraction, keep it explicitly a scripted concept simulation; do not imply that a new model has already been integrated."
+    }
+  ],
+  "evidence": {
+    "files_reviewed": [
+      "/workspace/scratch/5b3fa551e768/vasooli-bhai/mobile-engine.js",
+      "/workspace/scratch/5b3fa551e768/vasooli-bhai/mobile-engine.test.js",
+      "/workspace/scratch/5b3fa551e768/vasooli-bhai/mobile-ui.js"
+    ],
+    "status": "Source and existing test assertions inspected. Tests were not rerun by this scenario audit task; no production/UI files were changed."
+  }
+}

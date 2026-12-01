@@ -1,0 +1,94 @@
+{
+  "person": "vinayak",
+  "title": "Vasooli Bhai · Vinayak K · Android walkthrough",
+  "clock": "17:30",
+  "date": "Mon, 30 Nov",
+  "intro": {
+    "duration": 6.8
+  },
+  "sms_intro": {
+    "duration": 6.5,
+    "note": "A private shop update arrives by SMS. Open the simulated response link."
+  },
+  "comments": "Fictional concept demonstration for Sourabh ke Swadisht Soumose. Customer identity and balance appear only on the private response page. The merchant-review state change is shown directly; no approval SMS is invented.",
+  "scenes": [
+    {
+      "image": "../../captures/v01_balance.jpg",
+      "duration": 5.5,
+      "note": "Review the ₹1,250 balance in the private customer page.",
+      "browser": true,
+      "transition": "scroll",
+      "tap": null
+    },
+    {
+      "image": "../../captures/v02_choices.jpg",
+      "duration": 3.5,
+      "note": "Choose “I need more time” to propose a payment date.",
+      "browser": true,
+      "transition": "modal"
+    },
+    {
+      "image": "../../captures/v03_promise_empty.jpg",
+      "duration": 2.0,
+      "note": "Open the date and message form.",
+      "browser": true,
+      "transition": "fade",
+      "tap": null,
+      "keyboard": "text"
+    },
+    {
+      "image": "../../captures/v04_promise_filled.jpg",
+      "duration": 2.2,
+      "note": "Type the request explaining when the salary arrives.",
+      "browser": true,
+      "transition": "fade",
+      "tap": null,
+      "keyboard": "text",
+      "name": "v04_promise_filled_typing"
+    },
+    {
+      "image": "../../captures/v04_promise_filled.jpg",
+      "duration": 5.5,
+      "note": "Propose 7 December and review the complete message before sending.",
+      "browser": true,
+      "transition": "fade",
+      "name": "v04_promise_filled_review"
+    },
+    {
+      "image": "../../captures/v05_pending_top.jpg",
+      "duration": 4.5,
+      "note": "The request is waiting for approval; ₹1,250 remains outstanding.",
+      "browser": true,
+      "transition": "scroll",
+      "tap": null,
+      "scroll_delta": 661,
+      "transition_duration": 0.7
+    },
+    {
+      "image": "../../captures/v06_pending_reply.jpg",
+      "duration": 5.5,
+      "note": "The shopkeeper must approve the proposed date.",
+      "browser": true,
+      "transition": "cut",
+      "tap": null
+    },
+    {
+      "image": "../../captures/v07_approved_top.jpg",
+      "duration": 4.5,
+      "note": "After Sourabh approves, the promise is recorded and the balance remains ₹1,250.",
+      "browser": true,
+      "transition": "scroll",
+      "tap": null,
+      "scroll_delta": 683,
+      "transition_duration": 0.7
+    },
+    {
+      "image": "../../captures/v08_agreed_date.jpg",
+      "duration": 6.5,
+      "note": "The agreed date is 7 December at 6 PM. The ₹1,250 remains due.",
+      "browser": true,
+      "transition": "none",
+      "tap": null
+    }
+  ]
+}

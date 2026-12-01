@@ -1,0 +1,9 @@
+
+> vasoolibhai-workspace@0.5.0 verify
+> python3 tools/verify.py
+
+{"video": "Vasooli-Bhai-Merchant.mp4", "bytes": 13755014, "sha256": "ace7b03c2189ccf431bd390e3d1c37da5960d634e2b4bbee42aedb1d4312d397", "duration_seconds": 184.9, "video_codec": "h264", "audio_codec": "aac", "resolution": "1080x2160"}
+{"video": "Vasooli-Bhai-YN.mp4", "bytes": 7681438, "sha256": "91529e2d2a487f4898c94fafeca0cea049edecb4f2b9e7c7b4438e9e7fa86076", "duration_seconds": 106.8, "video_codec": "h264", "audio_codec": "aac", "resolution": "1080x2160"}
+{"video": "Vasooli-Bhai-Vinayak-K.mp4", "bytes": 3367265, "sha256": "a6c221878b040d4a98c65e2ac556a7af456d2aa01325f67f8c6e76aa17a9d837", "duration_seconds": 53.0, "video_codec": "h264", "audio_codec": "aac", "resolution": "1080x2160"}
+{"video": "Vasooli-Bhai-Jaipal.mp4", "bytes": 3286925, "sha256": "835aa4b67188f5f50099ca57b942853bd1c71c512367e1f94a3048e8baea54bc", "duration_seconds": 53.5, "video_codec": "h264", "audio_codec": "aac", "resolution": "1080x2160"}
+PASS: 21 required files, 4 walkthrough MP4s, and archive integrity. Media metadata checked if ffprobe is available.

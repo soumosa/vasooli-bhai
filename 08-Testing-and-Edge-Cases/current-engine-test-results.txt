@@ -1,0 +1,86 @@
+
+> vasoolibhai-workspace@0.5.0 test
+> node --test 08-Testing-and-Edge-Cases/*.test.cjs
+
+TAP version 13
+# Subtest: opening ledger and permissions
+ok 1 - opening ledger and permissions
+  ---
+  duration_ms: 14.947509
+  type: 'test'
+  ...
+# Subtest: review mode and send-time permissions
+ok 2 - review mode and send-time permissions
+  ---
+  duration_ms: 2.293209
+  type: 'test'
+  ...
+# Subtest: quiet hours, cooldown, generic preview
+ok 3 - quiet hours, cooldown, generic preview
+  ---
+  duration_ms: 6.474012
+  type: 'test'
+  ...
+# Subtest: STOP suppresses all channels; wrong number cannot be overridden
+ok 4 - STOP suppresses all channels; wrong number cannot be overridden
+  ---
+  duration_ms: 5.037406
+  type: 'test'
+  ...
+# Subtest: payment claim and dispute preserve original reply and balances
+ok 5 - payment claim and dispute preserve original reply and balances
+  ---
+  duration_ms: 0.973885
+  type: 'test'
+  ...
+# Subtest: full personalized scenario reconciles opening, cash, digital and outstanding
+ok 6 - full personalized scenario reconciles opening, cash, digital and outstanding
+  ---
+  duration_ms: 14.44899
+  type: 'test'
+  ...
+# Subtest: split totals, minimum and date guard; rejected action atomic
+ok 7 - split totals, minimum and date guard; rejected action atomic
+  ---
+  duration_ms: 1.089428
+  type: 'test'
+  ...
+# Subtest: cash cannot conflict with payment processing; mismatch rejected
+ok 8 - cash cannot conflict with payment processing; mismatch rejected
+  ---
+  duration_ms: 0.848927
+  type: 'test'
+  ...
+# Subtest: delivery failure does not fallback
+ok 9 - delivery failure does not fallback
+  ---
+  duration_ms: 1.031622
+  type: 'test'
+  ...
+# Subtest: global pause still permits valid provider result
+ok 10 - global pause still permits valid provider result
+  ---
+  duration_ms: 1.543971
+  type: 'test'
+  ...
+# Subtest: merchant command does not execute pause
+ok 11 - merchant command does not execute pause
+  ---
+  duration_ms: 0.63843
+  type: 'test'
+  ...
+# Subtest: reject invalid history and unsupported actions
+ok 12 - reject invalid history and unsupported actions
+  ---
+  duration_ms: 0.603057
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 109.410973

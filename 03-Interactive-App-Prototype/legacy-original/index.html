@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vasooli Bhai • Merchant workspace</title>
+<style>
+:root{color-scheme:light;--ink:#18312b;--sub:#496057;--paper:#f7f6ef;--green:#145d48;--line:#dce4db;--lime:#edf5df;--gold:#f4e4b8}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.52 system-ui,sans-serif}header{background:#153f34;color:#fff;padding:32px max(22px,calc((100vw - 1120px)/2));min-height:166px}header p{color:#dcebe5;margin:4px 0}h1{font:700 clamp(36px,7vw,58px)/1.05 Georgia,serif;margin:10px 0 4px;letter-spacing:-1px}h2,h3,p{margin-top:0}h2{font-size:23px;margin-bottom:7px}h3{font-size:15px;margin-bottom:7px}.label{font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:750}.pill{display:inline-block;border-radius:99px;padding:4px 10px;color:#263e31;background:var(--lime);font-size:12px;font-weight:750}.sim{background:var(--gold);color:#433413}.wrap{max-width:1164px;margin:auto;padding:22px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:17px}.toolbar p{margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:minmax(255px,1fr) minmax(0,2.2fr);gap:16px;align-items:start}.panel{min-width:0;background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px;margin-bottom:14px}.quiet{color:var(--sub);font-size:13px}.metric{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:13px 0}.metric div{background:#f3f6f0;padding:9px;border-radius:9px;min-width:0}.metric strong{display:block;font-size:clamp(14px,3vw,21px);overflow-wrap:anywhere}.selection{width:100%;text-align:left;margin:4px 0;padding:9px 11px}.selection[aria-pressed=true]{background:var(--lime);border-color:#86a78d}.selection strong{display:block;overflow-wrap:anywhere}
+button,input,select{font:inherit}button{border-radius:8px;border:1px solid #abbbb0;background:white;color:var(--ink);padding:7px 11px;cursor:pointer;font-weight:650}button.primary{background:var(--green);color:#fff;border-color:var(--green)}button:disabled{opacity:.55;cursor:default}button:hover:not(:disabled){filter:brightness(.95)}:focus-visible{outline:3px solid #329878;outline-offset:2px}input:not([type=checkbox]),select{width:100%;background:#fff;border:1px solid #a6b9ab;border-radius:7px;padding:7px 8px;min-height:40px;color:var(--ink)}label{display:block;font-size:13px;font-weight:630;margin-bottom:8px}.fields{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px}.check{font-weight:500}.box{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.pay{background:var(--lime);padding:12px;border-radius:8px;margin-top:10px}.pay h3{margin-bottom:2px}.pay p{margin-bottom:6px}.event{border-left:3px solid #c9d8cd;margin:10px 0;padding:0 0 0 10px;overflow-wrap:anywhere}.event p{margin:2px 0 0}.nudge{font-size:12px;color:#6b3a21}.msg{min-height:1.5em;font-weight:650;margin:2px 0 6px}.error{color:#8b251b}summary{cursor:pointer;font-weight:650;margin-bottom:7px}footer{color:var(--sub);font-size:12px;margin-top:8px}@media(max-width:760px){.grid{grid-template-columns:1fr}.wrap{padding:14px}header{padding:23px 17px;min-height:0}}@media(max-width:390px){.fields{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><span class="label">Merchant workspace</span><h1>Vasooli Bhai</h1><p>Collect faster. Stay friends.</p></header>
+<main class="wrap">
+<div class="toolbar"><div><span class="pill sim">SIMULATION ONLY</span><p id="clock" class="quiet"></p></div><div class="actions"><button id="day">+1 day</button><button id="time">Set 9 PM / 10 AM</button><button id="reset">Reset demo</button></div></div>
+<p class="msg" id="message" role="status"></p>
+<div class="grid">
+<section aria-label="Ledger and settings">
+<div class="panel"><h2>Udhaar ledger</h2><p class="quiet">Select a balance to see its conversation and next action.</p><div id="customers"></div></div>
+<div class="panel"><details><summary>Add a demo balance</summary><form id="add">
+<label>Customer name<input name="name" required maxlength="60" placeholder="Fictional name"></label>
+<label>Outstanding amount in ₹<input name="amount" required inputmode="decimal" placeholder="850"></label>
+<label>Message language<select name="language"><option value="hi">Hinglish</option><option value="mr">Marathi</option><option value="en">English</option></select></label>
+<label class="check"><input type="checkbox" name="consent"> Simulate recorded consent to contact</label>
+<button type="submit" class="primary">Add to ledger</button></form></details></div>
+<div class="panel"><h3>Merchant policy</h3><label>Minimum upfront payment<select id="minimum"><option value="30">30%</option><option value="50">50%</option><option value="75">75%</option></select></label><p class="quiet">Contact hours: 9 AM to 8 PM IST. Day 18 is merchant review only.</p></div>
+</section>
+<section id="workspace" aria-label="Selected balance"></section>
+</div>
+<footer>Use fictional names only. State is stored in this browser when supported. No WhatsApp message, payment link, payment, or voice recording leaves this page.</footer>
+</main>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

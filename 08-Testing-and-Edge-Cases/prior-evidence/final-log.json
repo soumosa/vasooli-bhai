@@ -1,0 +1,770 @@
+{
+  "kind": "fictional-vasooli-mobile-demo",
+  "exportedDemoTime": "4 Dec 2026, 6:00 pm IST",
+  "totals": {
+    "original": 270000,
+    "adjustments": 0,
+    "outstanding": 125000,
+    "collected": 145000,
+    "digital": 85000,
+    "cash": 60000,
+    "openCustomers": 1,
+    "needsReview": 0,
+    "dueToday": 0
+  },
+  "activity": [
+    {
+      "id": "event-1",
+      "actor": "Merchant",
+      "kind": "ledger",
+      "title": "Opening balance",
+      "text": "₹850 added to Y N’s fictional tab.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-2",
+      "actor": "Merchant",
+      "kind": "ledger",
+      "title": "Opening balance",
+      "text": "₹1,250 added to Vinayak K’s fictional tab.",
+      "at": 1796040000000,
+      "customerId": "vinayak"
+    },
+    {
+      "id": "event-3",
+      "actor": "Merchant",
+      "kind": "ledger",
+      "title": "Opening balance",
+      "text": "₹600 added to Jaipal’s fictional tab.",
+      "at": 1796040000000,
+      "customerId": "jaipal"
+    },
+    {
+      "id": "event-5",
+      "actor": "Merchant",
+      "kind": "agent",
+      "title": "Agent preferences updated",
+      "text": "Review-first mode, 1 reminder(s) per customer per day, and a 72-hour reminder cooldown.",
+      "at": 1796040000000
+    },
+    {
+      "id": "event-6",
+      "actor": "Merchant",
+      "kind": "channel",
+      "title": "Paytm app simulation ready",
+      "text": "Paytm notification delivery is simulated. Production needs a Paytm merchant integration, a linked customer account, and notification permission.",
+      "at": 1796040000000
+    },
+    {
+      "id": "event-7",
+      "actor": "Merchant",
+      "kind": "channel",
+      "title": "SMS simulation ready",
+      "text": "No SMS was sent. Production requires an approved sender route, registrations, templates, and a secure response/opt-out page.",
+      "at": 1796040000000
+    },
+    {
+      "id": "event-8",
+      "actor": "Merchant",
+      "kind": "agent",
+      "title": "Vasooli Bhai enabled",
+      "text": "Demo assistant enabled. No live messaging or payment provider is connected.",
+      "at": 1796040000000
+    },
+    {
+      "id": "event-10",
+      "actor": "Merchant",
+      "kind": "consent",
+      "title": "Customer permission recorded",
+      "text": "SMS: Vinayak agreed in shop · 30 Nov.",
+      "at": 1796040000000,
+      "customerId": "vinayak"
+    },
+    {
+      "id": "event-12",
+      "actor": "Vasooli Bhai",
+      "kind": "approval",
+      "title": "Reminder ready for approval",
+      "text": "A Paytm app draft is ready. No message has been sent.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-14",
+      "actor": "Vasooli Bhai",
+      "kind": "approval",
+      "title": "Reminder ready for approval",
+      "text": "A SMS draft is ready. No message has been sent.",
+      "at": 1796040000000,
+      "customerId": "vinayak"
+    },
+    {
+      "id": "event-16",
+      "actor": "Vasooli Bhai",
+      "kind": "approval",
+      "title": "Reminder ready for approval",
+      "text": "A SMS draft is ready. No message has been sent.",
+      "at": 1796040000000,
+      "customerId": "jaipal"
+    },
+    {
+      "id": "event-17",
+      "actor": "Vasooli Bhai",
+      "kind": "scheduler",
+      "title": "Demo follow-up check complete",
+      "text": "3 eligible customer(s) processed. Blocked cases were left for review.",
+      "at": 1796040000000
+    },
+    {
+      "id": "event-18",
+      "actor": "Vasooli Bhai",
+      "kind": "message",
+      "title": "Demo message sent",
+      "text": "Paytm app: Namaste Y N, main Sourabh ke Swadisht Soumose ka digital assistant Vasooli Bhai hoon. Aapke khate mein ₹850 baaki hain. Payment, doosri tareekh, ya balance par sawaal ho toh batayein. Reminders band karne ke liye STOP chunein.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-19",
+      "actor": "Merchant",
+      "kind": "approval",
+      "title": "Message approved",
+      "text": "The selected demo message was approved and sent in the simulation.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-20",
+      "actor": "Vasooli Bhai",
+      "kind": "message",
+      "title": "Demo message sent",
+      "text": "SMS: Namaste, Sourabh ke Swadisht Soumose se aapke khate ka update hai. Apna balance dekhne, jawab dene ya reminders band karne ke liye customer page kholen. Is SMS sender ko reply na karein. Demo message.",
+      "at": 1796040000000,
+      "customerId": "vinayak"
+    },
+    {
+      "id": "event-21",
+      "actor": "Merchant",
+      "kind": "approval",
+      "title": "Message approved",
+      "text": "The selected demo message was approved and sent in the simulation.",
+      "at": 1796040000000,
+      "customerId": "vinayak"
+    },
+    {
+      "id": "event-22",
+      "actor": "Vasooli Bhai",
+      "kind": "message",
+      "title": "Demo message sent",
+      "text": "SMS: Namaste, Sourabh ke Swadisht Soumose se aapke khate ka update hai. Apna balance dekhne, jawab dene ya reminders band karne ke liye customer page kholen. Is SMS sender ko reply na karein. Demo message.",
+      "at": 1796040000000,
+      "customerId": "jaipal"
+    },
+    {
+      "id": "event-23",
+      "actor": "Merchant",
+      "kind": "approval",
+      "title": "Message approved",
+      "text": "The selected demo message was approved and sent in the simulation.",
+      "at": 1796040000000,
+      "customerId": "jaipal"
+    },
+    {
+      "id": "event-25",
+      "actor": "Customer",
+      "kind": "reply",
+      "title": "Split proposal received",
+      "text": "Is hafte kaam thoda kam mila, Sourabh bhai. ₹450 abhi aur baaki ₹400, 4 Dec ko shaam 6 baje tak de sakta hoon. Next: Merchant approval is required; the balance is unchanged.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-28",
+      "actor": "Customer",
+      "kind": "reply",
+      "title": "Promise date proposed",
+      "text": "Abhi shift mein hoon, Sourabh bhai. Salary 7 Dec ko aayegi. ₹1,250 us din shaam 6 baje tak de dunga. Next: Merchant approval is required; the balance is unchanged.",
+      "at": 1796040000000,
+      "customerId": "vinayak"
+    },
+    {
+      "id": "event-31",
+      "actor": "Customer",
+      "kind": "reply",
+      "title": "Payment claim needs verification",
+      "text": "Batch ke baad aaj ₹600 cash diye the, Sourabh bhai. Entry ek baar check kar do. Next: Verify the payment; do not reduce the balance from the reply alone.",
+      "at": 1796040000000,
+      "customerId": "jaipal"
+    },
+    {
+      "id": "event-34",
+      "actor": "System",
+      "kind": "request",
+      "title": "Demo payment request created",
+      "text": "₹450 requested; the outstanding balance has not changed.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-35",
+      "actor": "Merchant",
+      "kind": "proposal",
+      "title": "Repayment proposal approved",
+      "text": "₹450 now; ₹400 on 4 Dec 2026, 6:00 pm IST.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-36",
+      "actor": "Merchant",
+      "kind": "proposal",
+      "title": "Repayment proposal approved",
+      "text": "₹1,250 promised for 7 Dec 2026, 6:00 pm IST.",
+      "at": 1796040000000,
+      "customerId": "vinayak"
+    },
+    {
+      "id": "event-38",
+      "actor": "Merchant",
+      "kind": "payment",
+      "title": "Cash receipt recorded",
+      "text": "₹600 verified by merchant. Counter register se milaya: Jaipal ke ₹600 cash mil gaye. Entry confirm ki.",
+      "at": 1796040000000,
+      "customerId": "jaipal"
+    },
+    {
+      "id": "event-39",
+      "actor": "Customer",
+      "kind": "payment",
+      "title": "Demo payment processing",
+      "text": "₹450 initiated. The ledger is waiting for a matching success event.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-41",
+      "actor": "System simulator",
+      "kind": "payment",
+      "title": "Demo payment failed",
+      "text": "No money credited. The customer can retry with a new attempt.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-43",
+      "actor": "Customer",
+      "kind": "payment",
+      "title": "Demo payment processing",
+      "text": "₹450 initiated. The ledger is waiting for a matching success event.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-45",
+      "actor": "System simulator",
+      "kind": "payment",
+      "title": "Demo payment confirmed",
+      "text": "₹450 received. ₹400 remains outstanding.",
+      "at": 1796040000000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-47",
+      "actor": "Presenter",
+      "kind": "clock",
+      "title": "Demo clock advanced",
+      "text": "4 Dec 2026, 5:30 pm IST. Run due follow-ups to process the queue.",
+      "at": 1796385600000
+    },
+    {
+      "id": "event-48",
+      "actor": "Presenter",
+      "kind": "clock",
+      "title": "Demo clock changed",
+      "text": "4 Dec 2026, 6:00 pm IST.",
+      "at": 1796387400000
+    },
+    {
+      "id": "event-50",
+      "actor": "Vasooli Bhai",
+      "kind": "approval",
+      "title": "Reminder ready for approval",
+      "text": "A Paytm app draft is ready. No message has been sent.",
+      "at": 1796387400000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-51",
+      "actor": "Vasooli Bhai",
+      "kind": "scheduler",
+      "title": "Demo follow-up check complete",
+      "text": "1 eligible customer(s) processed. Blocked cases were left for review.",
+      "at": 1796387400000
+    },
+    {
+      "id": "event-53",
+      "actor": "Vasooli Bhai",
+      "kind": "message",
+      "title": "Demo message sent",
+      "text": "Paytm app: Namaste Y N, main Sourabh ke Swadisht Soumose ka digital assistant Vasooli Bhai hoon. Aapke khate mein ₹400 baaki hain. Payment, doosri tareekh, ya balance par sawaal ho toh batayein. Reminders band karne ke liye STOP chunein.",
+      "at": 1796387400000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-54",
+      "actor": "Merchant",
+      "kind": "approval",
+      "title": "Message approved",
+      "text": "The selected demo message was approved and sent in the simulation.",
+      "at": 1796387400000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-55",
+      "actor": "Customer",
+      "kind": "payment",
+      "title": "Demo payment processing",
+      "text": "₹400 initiated. The ledger is waiting for a matching success event.",
+      "at": 1796387400000,
+      "customerId": "yn"
+    },
+    {
+      "id": "event-57",
+      "actor": "System simulator",
+      "kind": "payment",
+      "title": "Demo payment confirmed",
+      "text": "₹400 received. ₹0 remains outstanding.",
+      "at": 1796387400000,
+      "customerId": "yn"
+    }
+  ],
+  "messages": [
+    {
+      "id": "message-11",
+      "customerId": "yn",
+      "channel": "paytm",
+      "direction": "outbound",
+      "kind": "reminder",
+      "text": "Namaste Y N, main Sourabh ke Swadisht Soumose ka digital assistant Vasooli Bhai hoon. Aapke khate mein ₹850 baaki hain. Payment, doosri tareekh, ya balance par sawaal ho toh batayein. Reminders band karne ke liye STOP chunein.",
+      "status": "sent",
+      "at": 1796040000000,
+      "balanceAtDraft": 85000,
+      "source": "paytm_inbox",
+      "notificationPreview": "Sourabh ke Swadisht Soumose has an update to your tab. Open Paytm to view it.",
+      "sentAt": 1796040000000
+    },
+    {
+      "id": "message-13",
+      "customerId": "vinayak",
+      "channel": "sms",
+      "direction": "outbound",
+      "kind": "reminder",
+      "text": "Namaste, Sourabh ke Swadisht Soumose se aapke khate ka update hai. Apna balance dekhne, jawab dene ya reminders band karne ke liye customer page kholen. Is SMS sender ko reply na karein. Demo message.",
+      "status": "sent",
+      "at": 1796040000000,
+      "balanceAtDraft": 125000,
+      "source": "secure_reply_page",
+      "responseRoute": "Secure customer page (simulated); do not reply to the SMS header",
+      "sentAt": 1796040000000
+    },
+    {
+      "id": "message-15",
+      "customerId": "jaipal",
+      "channel": "sms",
+      "direction": "outbound",
+      "kind": "reminder",
+      "text": "Namaste, Sourabh ke Swadisht Soumose se aapke khate ka update hai. Apna balance dekhne, jawab dene ya reminders band karne ke liye customer page kholen. Is SMS sender ko reply na karein. Demo message.",
+      "status": "sent",
+      "at": 1796040000000,
+      "balanceAtDraft": 60000,
+      "source": "secure_reply_page",
+      "responseRoute": "Secure customer page (simulated); do not reply to the SMS header",
+      "sentAt": 1796040000000
+    },
+    {
+      "id": "message-24",
+      "customerId": "yn",
+      "channel": "paytm",
+      "direction": "inbound",
+      "kind": "reply",
+      "text": "Is hafte kaam thoda kam mila, Sourabh bhai. ₹450 abhi aur baaki ₹400, 4 Dec ko shaam 6 baje tak de sakta hoon.",
+      "status": "received",
+      "at": 1796040000000,
+      "balanceAtDraft": 85000,
+      "source": "paytm_inbox",
+      "intent": "split",
+      "interpretation": "Two-part repayment proposal",
+      "nextStep": "Merchant approval is required; the balance is unchanged."
+    },
+    {
+      "id": "message-27",
+      "customerId": "vinayak",
+      "channel": "sms",
+      "direction": "inbound",
+      "kind": "reply",
+      "text": "Abhi shift mein hoon, Sourabh bhai. Salary 7 Dec ko aayegi. ₹1,250 us din shaam 6 baje tak de dunga.",
+      "status": "received",
+      "at": 1796040000000,
+      "balanceAtDraft": 125000,
+      "source": "secure_reply_page",
+      "intent": "promise",
+      "interpretation": "Promise-date proposal",
+      "nextStep": "Merchant approval is required; the balance is unchanged."
+    },
+    {
+      "id": "message-30",
+      "customerId": "jaipal",
+      "channel": "sms",
+      "direction": "inbound",
+      "kind": "reply",
+      "text": "Batch ke baad aaj ₹600 cash diye the, Sourabh bhai. Entry ek baar check kar do.",
+      "status": "received",
+      "at": 1796040000000,
+      "balanceAtDraft": 60000,
+      "source": "secure_reply_page",
+      "intent": "paid",
+      "interpretation": "Unverified payment claim",
+      "nextStep": "Verify the payment; do not reduce the balance from the reply alone."
+    },
+    {
+      "id": "message-49",
+      "customerId": "yn",
+      "channel": "paytm",
+      "direction": "outbound",
+      "kind": "reminder",
+      "text": "Namaste Y N, main Sourabh ke Swadisht Soumose ka digital assistant Vasooli Bhai hoon. Aapke khate mein ₹400 baaki hain. Payment, doosri tareekh, ya balance par sawaal ho toh batayein. Reminders band karne ke liye STOP chunein.",
+      "status": "sent",
+      "at": 1796387400000,
+      "balanceAtDraft": 40000,
+      "source": "paytm_inbox",
+      "notificationPreview": "Sourabh ke Swadisht Soumose has an update to your tab. Open Paytm to view it.",
+      "sentAt": 1796387400000
+    }
+  ],
+  "customers": [
+    {
+      "id": "yn",
+      "name": "Y N",
+      "phone": "98••• ••210",
+      "language": "hi",
+      "pushAvailable": true,
+      "original": 85000,
+      "paid": 85000,
+      "payments": [
+        {
+          "id": "request-42",
+          "amount": 45000,
+          "method": "digital",
+          "at": 1796040000000
+        },
+        {
+          "id": "request-52",
+          "amount": 40000,
+          "method": "digital",
+          "at": 1796387400000
+        }
+      ],
+      "adjustments": [],
+      "consent": {
+        "paytm": true,
+        "sms": false,
+        "at": 1796040000000,
+        "source": "Fictional customer permission recorded for this demo",
+        "records": {}
+      },
+      "preferredChannel": "paytm",
+      "paused": null,
+      "proposal": null,
+      "promise": null,
+      "request": null,
+      "review": null,
+      "nextAt": null,
+      "lastOutboundAt": 1796387400000,
+      "lastReplyAt": 1796040000000
+    },
+    {
+      "id": "vinayak",
+      "name": "Vinayak K",
+      "phone": "97••• ••641",
+      "language": "hi",
+      "pushAvailable": false,
+      "original": 125000,
+      "paid": 0,
+      "payments": [],
+      "adjustments": [],
+      "consent": {
+        "paytm": false,
+        "sms": true,
+        "at": 1796040000000,
+        "source": "Vinayak agreed in shop · 30 Nov",
+        "records": {
+          "sms": {
+            "allowed": true,
+            "at": 1796040000000,
+            "source": "Vinayak agreed in shop · 30 Nov"
+          }
+        }
+      },
+      "preferredChannel": "sms",
+      "paused": null,
+      "proposal": {
+        "type": "promise",
+        "today": 0,
+        "later": 125000,
+        "date": "2026-12-07",
+        "at": 1796646600000,
+        "status": "approved"
+      },
+      "promise": {
+        "at": 1796646600000,
+        "amount": 125000,
+        "reminded": false
+      },
+      "request": null,
+      "review": null,
+      "nextAt": 1796646600000,
+      "lastOutboundAt": 1796040000000,
+      "lastReplyAt": 1796040000000
+    },
+    {
+      "id": "jaipal",
+      "name": "Jaipal",
+      "phone": "99••• ••862",
+      "language": "hi",
+      "pushAvailable": false,
+      "original": 60000,
+      "paid": 60000,
+      "payments": [
+        {
+          "id": "cash-37",
+          "amount": 60000,
+          "method": "cash",
+          "note": "Counter register se milaya: Jaipal ke ₹600 cash mil gaye. Entry confirm ki.",
+          "at": 1796040000000
+        }
+      ],
+      "adjustments": [],
+      "consent": {
+        "paytm": false,
+        "sms": true,
+        "at": 1796040000000,
+        "source": "Fictional customer permission recorded for this demo",
+        "records": {}
+      },
+      "preferredChannel": "sms",
+      "paused": null,
+      "proposal": null,
+      "promise": null,
+      "request": null,
+      "review": null,
+      "nextAt": null,
+      "lastOutboundAt": 1796040000000,
+      "lastReplyAt": 1796040000000
+    }
+  ],
+  "providerEvents": [
+    {
+      "id": "provider-40",
+      "customerId": "yn",
+      "requestId": "request-33",
+      "amount": 45000,
+      "status": "failed",
+      "at": 1796040000000,
+      "attempt": 1
+    },
+    {
+      "id": "provider-44",
+      "customerId": "yn",
+      "requestId": "request-42",
+      "amount": 45000,
+      "status": "succeeded",
+      "at": 1796040000000,
+      "attempt": 2
+    },
+    {
+      "id": "provider-56",
+      "customerId": "yn",
+      "requestId": "request-52",
+      "amount": 40000,
+      "status": "succeeded",
+      "at": 1796387400000,
+      "attempt": 1
+    }
+  ],
+  "session": {
+    "version": 1,
+    "history": [
+      {
+        "action": "configure_agent",
+        "payload": {
+          "mode": "review",
+          "language": "hi",
+          "dailyCap": 1
+        }
+      },
+      {
+        "action": "setup_channel",
+        "payload": {
+          "channel": "paytm"
+        }
+      },
+      {
+        "action": "setup_channel",
+        "payload": {
+          "channel": "sms"
+        }
+      },
+      {
+        "action": "enable_agent",
+        "payload": {}
+      },
+      {
+        "action": "set_consent",
+        "payload": {
+          "id": "vinayak",
+          "channel": "sms",
+          "allowed": true,
+          "source": "Vinayak agreed in shop · 30 Nov"
+        }
+      },
+      {
+        "action": "run_due",
+        "payload": {}
+      },
+      {
+        "action": "approve_message",
+        "payload": {
+          "messageId": "message-11"
+        }
+      },
+      {
+        "action": "approve_message",
+        "payload": {
+          "messageId": "message-13"
+        }
+      },
+      {
+        "action": "approve_message",
+        "payload": {
+          "messageId": "message-15"
+        }
+      },
+      {
+        "action": "customer_reply",
+        "payload": {
+          "id": "yn",
+          "intent": "split",
+          "text": "Is hafte kaam thoda kam mila, Sourabh bhai. ₹450 abhi aur baaki ₹400, 4 Dec ko shaam 6 baje tak de sakta hoon.",
+          "today": "450.00",
+          "later": "400.00",
+          "date": "2026-12-04"
+        }
+      },
+      {
+        "action": "customer_reply",
+        "payload": {
+          "id": "vinayak",
+          "intent": "promise",
+          "text": "Abhi shift mein hoon, Sourabh bhai. Salary 7 Dec ko aayegi. ₹1,250 us din shaam 6 baje tak de dunga.",
+          "date": "2026-12-07"
+        }
+      },
+      {
+        "action": "customer_reply",
+        "payload": {
+          "id": "jaipal",
+          "intent": "paid",
+          "text": "Batch ke baad aaj ₹600 cash diye the, Sourabh bhai. Entry ek baar check kar do."
+        }
+      },
+      {
+        "action": "approve_proposal",
+        "payload": {
+          "id": "yn"
+        }
+      },
+      {
+        "action": "approve_proposal",
+        "payload": {
+          "id": "vinayak"
+        }
+      },
+      {
+        "action": "record_cash",
+        "payload": {
+          "id": "jaipal",
+          "amount": "600.00",
+          "note": "Counter register se milaya: Jaipal ke ₹600 cash mil gaye. Entry confirm ki."
+        }
+      },
+      {
+        "action": "start_payment",
+        "payload": {
+          "id": "yn"
+        }
+      },
+      {
+        "action": "payment_result",
+        "payload": {
+          "id": "yn",
+          "requestId": "request-33",
+          "amount": 45000,
+          "status": "failed"
+        }
+      },
+      {
+        "action": "start_payment",
+        "payload": {
+          "id": "yn"
+        }
+      },
+      {
+        "action": "payment_result",
+        "payload": {
+          "id": "yn",
+          "requestId": "request-42",
+          "amount": 45000,
+          "status": "succeeded"
+        }
+      },
+      {
+        "action": "advance_day",
+        "payload": {
+          "days": 4
+        }
+      },
+      {
+        "action": "set_clock",
+        "payload": {
+          "hour": 18
+        }
+      },
+      {
+        "action": "run_due",
+        "payload": {}
+      },
+      {
+        "action": "approve_message",
+        "payload": {
+          "messageId": "message-49"
+        }
+      },
+      {
+        "action": "start_payment",
+        "payload": {
+          "id": "yn"
+        }
+      },
+      {
+        "action": "payment_result",
+        "payload": {
+          "id": "yn",
+          "requestId": "request-52",
+          "amount": 40000,
+          "status": "succeeded"
+        }
+      }
+    ]
+  }
+}
